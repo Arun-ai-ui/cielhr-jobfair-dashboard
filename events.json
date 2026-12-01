@@ -347,6 +347,19 @@
     "lastVerified": "2026-08-27"
   },
   {
+    "id": "auto-75",
+    "name": "Bharat Expo Hub — Mega Recruitment & Business Networking Expo",
+    "date": "2026-12-05 to 2026-12-06",
+    "region": "New Delhi (NSIC Exhibition Complex, Okhla Industrial Estate), Delhi NCR",
+    "org": "Bharat Expo Hub",
+    "fmt": "Physical — 09:30/10:00 AM to 06:30/07:00 PM, two full days",
+    "fee": "",
+    "regClose": "",
+    "url": "https://www.bharatexpohub.com",
+    "source": "https://www.bharatexpohub.com",
+    "lastVerified": "2026-12-01"
+  },
+  {
     "id": "auto-59",
     "name": "HackerX - Chennai (tech hiring event for employers and engineers)",
     "date": "2026-12-17",
@@ -399,6 +412,19 @@
     "lastVerified": "2026-11-11"
   },
   {
+    "id": "auto-74",
+    "name": "Job Fair — Employer, Abilities India Expo 2026",
+    "date": "2026-12-20 to 2026-12-22",
+    "region": "Bengaluru, Karnataka (South India)",
+    "org": "Abilities India Expo",
+    "fmt": "Physical — KTPO International Exhibition and Convention Centre, Bengaluru",
+    "fee": "",
+    "regClose": "",
+    "url": "https://abilitiesindiaexpo.com/programs/employer",
+    "source": "https://abilitiesindiaexpo.com/programs/employer",
+    "lastVerified": "2026-12-01"
+  },
+  {
     "id": "auto-67",
     "name": "Mega Job Fair 2026 — Mewar University",
     "date": "2026-12-23",
@@ -410,6 +436,45 @@
     "url": "https://www.facebook.com/mewaruniversity/posts/-mega-job-fair-2026-grand-announcement-mewar-university-is-proud-to-announce-its/1541039644697376",
     "source": "https://www.facebook.com/mewaruniversity/posts/-mega-job-fair-2026-grand-announcement-mewar-university-is-proud-to-announce-its/1541039644697376",
     "lastVerified": "2026-11-12"
+  },
+  {
+    "id": "auto-76",
+    "name": "The National Job Fair 2.0",
+    "date": "2027-01-08 to 2027-01-09",
+    "region": "New Delhi (NSIC Exhibition Complex, Okhla), Delhi NCR",
+    "org": "Not verified in findings — announced via a single Instagram post; organiser unconfirmed",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://www.instagram.com/p/DRCXP3tkfCP",
+    "source": "https://www.instagram.com/p/DRCXP3tkfCP",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "auto-77",
+    "name": "NextGen Career Connect Employment Fair 2027 (building materials industry)",
+    "date": "2027-01-16 to 2027-01-17",
+    "region": "Janakpuri, New Delhi, Delhi NCR",
+    "org": "PAINTVISION (organiser listed on MeetGrow)",
+    "fmt": "Physical — Hyatt Centric Janakpuri New Delhi, 10:00 AM – 5:00 PM IST, exhibition/trade visitors",
+    "fee": "Free entry and free registration for job seekers; exhibitor stall packages (shell scheme, raw space, premium corner booths) available, rates not published",
+    "regClose": "",
+    "url": "https://www.meetgrow.in/events/nextgen-career-connect-employment-fair-2027",
+    "source": "https://www.meetgrow.in/events/nextgen-career-connect-employment-fair-2027",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "auto-78",
+    "name": "Bharat Renewable Job Fair 2nd Edition",
+    "date": "2027-01-29 to 2027-01-31",
+    "region": "Jaipur, Rajasthan (JECC Exhibition Center, Sitapura, Tonk Road) — North/West India",
+    "org": "Bharat Renewable Job Fair 2.0",
+    "fmt": "Physical — business event, from 10:00 AM daily",
+    "fee": "Not published — listing says \"See ticket page\"",
+    "regClose": "",
+    "url": "https://jaipur2go.in/event/bharat-renewable-job-fair-2nd-edition-20270129-f069b1",
+    "source": "https://jaipur2go.in/event/bharat-renewable-job-fair-2nd-edition-20270129-f069b1",
+    "lastVerified": "2026-12-01"
   },
   {
     "id": "auto-66",
@@ -671,19 +736,6 @@
     "lastVerified": "2026-10-08"
   },
   {
-    "id": "auto-45",
-    "name": "National Career Service (NCS) Employment Fair 2026",
-    "date": "Recurring — check portal",
-    "region": "India",
-    "org": "Ministry of Labour and Employment, Government of India",
-    "fmt": "online",
-    "fee": "",
-    "regClose": "",
-    "url": "https://rojgarsangam.in/ncs-employment-fair-online-registration",
-    "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration",
-    "lastVerified": "2026-10-05"
-  },
-  {
     "id": "auto-60",
     "name": "National Career Service (NCS) Job Fairs / Rojgaar Melas - ongoing listings across states",
     "date": "Recurring — check portal",
@@ -876,6 +928,32 @@
     "url": "https://www.facebook.com/itijobsbeta/posts/yuva-sangam-job-fair-2026-rewa-madhya-pradeshyuva-sangam-job-fair-2026-rewa-dist/1550647640398872",
     "source": "https://www.facebook.com/itijobsbeta/posts/yuva-sangam-job-fair-2026-rewa-madhya-pradeshyuva-sangam-job-fair-2026-rewa-dist/1550647640398872",
     "lastVerified": "2026-09-08"
+  },
+  {
+    "id": "auto-79",
+    "name": "Bihar Rojgar Mela 2026 (district-level job fairs)",
+    "date": "Recurring — check portal (2026 edition schedule ran 2026-10-01 to 2026-11-30; all published district dates have passed as of 2026-12-01)",
+    "region": "Bihar — district-level venues across 14 districts (East India)",
+    "org": "Youth, Employment & Skill Development Department, Bihar, supported by Bihar Skill Development Mission",
+    "fmt": "Physical — district-level job fairs, generally 10:30 AM to 4:00 PM; online and on-spot registration; direct interview / skill-based selection",
+    "fee": "Free (application fee)",
+    "regClose": "",
+    "url": "https://detjob.bihar.gov.in/home",
+    "source": "https://biharhelp.in/bihar-rojgar-mela-2026",
+    "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "auto-45",
+    "name": "NCS Employment Fair 2026 / NCS Job Fair / NCS Rozgar Mela (National Career Service)",
+    "date": "Recurring — check portal (registration window stated as 2026-01-01 to 2026-12-31; individual fair dates published district-wise on the portal)",
+    "region": "Pan-India — connects job seekers with private and public employers across India",
+    "org": "National Career Service (NCS)",
+    "fmt": "Hybrid — online registration with district-level fair process",
+    "fee": "",
+    "regClose": "",
+    "url": "https://rojgarsangam.in/ncs-employment-fair-online-registration",
+    "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration",
+    "lastVerified": "2026-10-05"
   },
   {
     "id": "e10",
