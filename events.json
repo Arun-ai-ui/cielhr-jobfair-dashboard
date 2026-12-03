@@ -360,6 +360,19 @@
     "lastVerified": "2026-12-01"
   },
   {
+    "id": "auto-80",
+    "name": "Rozgar Mela 2026 Job Fair — Lloyd Institute of Engineering & Technology (LIET), Greater Noida",
+    "date": "2026-12-09",
+    "region": "Greater Noida, Uttar Pradesh (North India)",
+    "org": "Lloyd Institute of Engineering & Technology (LIET), Greater Noida",
+    "fmt": "Not specified in source",
+    "fee": "",
+    "regClose": "",
+    "url": "https://www.facebook.com/LIETNOIDA/posts/lloyd-institute-of-engineering-technology-liet-greater-noida-is-pleased-to-host-/1456858733260759",
+    "source": "https://www.facebook.com/LIETNOIDA/posts/lloyd-institute-of-engineering-technology-liet-greater-noida-is-pleased-to-host-/1456858733260759",
+    "lastVerified": "2026-12-03"
+  },
+  {
     "id": "auto-59",
     "name": "HackerX - Chennai (tech hiring event for employers and engineers)",
     "date": "2026-12-17",
@@ -477,6 +490,19 @@
     "lastVerified": "2026-12-01"
   },
   {
+    "id": "auto-82",
+    "name": "Bharat Jobs Fair 2027 (Career Counseling & Mock Interviews 15–16 Feb; Mega Hiring Day 17 Feb)",
+    "date": "2027-02-15",
+    "region": "Meerut / NCR, Uttar Pradesh (North India)",
+    "org": "Bharat Jobs Fair (organizer not named in the source)",
+    "fmt": "Physical (on-ground) with hybrid hiring elements, per organizer",
+    "fee": "",
+    "regClose": "",
+    "url": "https://bharatjobsfair.com/home",
+    "source": "https://bharatjobsfair.com/faqs",
+    "lastVerified": "2026-12-03"
+  },
+  {
     "id": "auto-66",
     "name": "Bharat Jobs Fair 2027",
     "date": "2027-02-15 to 2027-02-17",
@@ -553,6 +579,19 @@
     "url": "https://www.instagram.com/p/DXZhcFumHwS",
     "source": "https://www.instagram.com/p/DXZhcFumHwS",
     "lastVerified": "2026-11-12"
+  },
+  {
+    "id": "auto-81",
+    "name": "DGR Job Fair — Ranchi (December 2026)",
+    "date": "December 2026 — exact date not published; check portal",
+    "region": "Ranchi",
+    "org": "Directorate General of Resettlement (DGR) — registration via ESM Hire",
+    "fmt": "Not specified in source",
+    "fee": "",
+    "regClose": "",
+    "url": "https://esmhire.com",
+    "source": "https://www.facebook.com/dgrindia/posts/dgr-job-fairs-december-2026-new-cities-new-opportunities-a-promising-month-ahead/1215684351240702",
+    "lastVerified": "2026-12-03"
   },
   {
     "id": "auto-61",
@@ -800,6 +839,19 @@
     "lastVerified": "2026-08-27"
   },
   {
+    "id": "auto-45",
+    "name": "NCS Employment Fair / National Career Service Job Fairs (district-level, year-round)",
+    "date": "Recurring — check portal",
+    "region": "Pan-India (28 states and 8 Union Territories; district employment exchanges publish fairs weekly/monthly)",
+    "org": "Ministry of Labour and Employment, Government of India (National Career Service)",
+    "fmt": "Online registration; individual fairs held online or offline",
+    "fee": "₹0 (free registration and free participation in any online or offline job fair)",
+    "regClose": "As per individual job fair event",
+    "url": "https://rojgarsangam.in/ncs-employment-fair-online-registration",
+    "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration",
+    "lastVerified": "2026-10-05"
+  },
+  {
     "id": "auto-32",
     "name": "NIELIT Ropar Job Fair 2026",
     "date": "Recurring — check portal",
@@ -824,6 +876,19 @@
     "url": "https://adiwasidisom.com/nijukti-mela-2026-odisha",
     "source": "https://adiwasidisom.com/nijukti-mela-2026-odisha",
     "lastVerified": "2026-09-07"
+  },
+  {
+    "id": "auto-83",
+    "name": "Niyukthi Job Fest 2026 (Kerala district job fairs)",
+    "date": "Recurring — check portal",
+    "region": "Kerala (held regularly across districts)",
+    "org": "Kerala Department of Employment (district employment exchanges and employability centres)",
+    "fmt": "Not specified in source",
+    "fee": "",
+    "regClose": "",
+    "url": "https://privatejobs.employment.kerala.gov.in/",
+    "source": "https://sarkariyojana.com/niyukthi-job-fest",
+    "lastVerified": "2026-12-03"
   },
   {
     "id": "auto-28",
@@ -941,19 +1006,6 @@
     "url": "https://detjob.bihar.gov.in/home",
     "source": "https://biharhelp.in/bihar-rojgar-mela-2026",
     "lastVerified": "2026-12-01"
-  },
-  {
-    "id": "auto-45",
-    "name": "NCS Employment Fair 2026 / NCS Job Fair / NCS Rozgar Mela (National Career Service)",
-    "date": "Recurring — check portal (registration window stated as 2026-01-01 to 2026-12-31; individual fair dates published district-wise on the portal)",
-    "region": "Pan-India — connects job seekers with private and public employers across India",
-    "org": "National Career Service (NCS)",
-    "fmt": "Hybrid — online registration with district-level fair process",
-    "fee": "",
-    "regClose": "",
-    "url": "https://rojgarsangam.in/ncs-employment-fair-online-registration",
-    "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration",
-    "lastVerified": "2026-10-05"
   },
   {
     "id": "e10",
