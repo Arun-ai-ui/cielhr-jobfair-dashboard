@@ -412,6 +412,19 @@
     "lastVerified": "2026-08-27"
   },
   {
+    "id": "auto-84",
+    "name": "UP Rojgar Mela (Rojgaar Sangam) – Gorakhpur at Government I.T.I., Chargawan",
+    "date": "2026-12-18",
+    "region": "Gorakhpur, Uttar Pradesh",
+    "org": "Uttar Pradesh Rojgar Mission (Rojgaar Sangam), Government of Uttar Pradesh",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://rojgaarsangam.up.gov.in/RojgaarMela.aspx",
+    "source": "https://rojgaarsangam.up.gov.in/RojgaarMela.aspx",
+    "lastVerified": "2026-12-04"
+  },
+  {
     "id": "auto-63",
     "name": "Shekhawati Rojgar Mela 2026",
     "date": "2026-12-19 to 2026-12-20",
@@ -491,15 +504,15 @@
   },
   {
     "id": "auto-82",
-    "name": "Bharat Jobs Fair 2027 (Career Counseling & Mock Interviews 15–16 Feb; Mega Hiring Day 17 Feb)",
+    "name": "Bharat Jobs Fair 2027 (physical + hybrid hiring event; 500+ companies, 25,000+ jobs) — 15-17 February 2027",
     "date": "2027-02-15",
-    "region": "Meerut / NCR, Uttar Pradesh (North India)",
-    "org": "Bharat Jobs Fair (organizer not named in the source)",
-    "fmt": "Physical (on-ground) with hybrid hiring elements, per organizer",
+    "region": "Meerut/NCR, Uttar Pradesh (airmeet.com listing says Noida, Uttar Pradesh)",
+    "org": "Bharat Jobs Fair (bharatjobsfair.com)",
+    "fmt": "Hybrid",
     "fee": "",
     "regClose": "",
     "url": "https://bharatjobsfair.com/home",
-    "source": "https://bharatjobsfair.com/faqs",
+    "source": "https://bharatjobsfair.com/home; https://www.airmeet.com/hub/blog/global-job-fairs-and-career-events-2026-2027",
     "lastVerified": "2026-12-03"
   },
   {
@@ -828,15 +841,16 @@
   },
   {
     "id": "e5",
-    "name": "NCS Employment Fair (Rojgar Sangam)",
+    "name": "NCS / Model Career Centre Job Fairs and Placement Drives (recurring monthly fairs across states; calendar published on NCS portal)",
     "date": "Recurring — check portal",
-    "region": "Pan-India, district-wise (all zones)",
-    "org": "National Career Service, Govt of India",
+    "region": "Pan-India multi-state (NCS/Model Career Centres; newsletter lists fairs in Uttar Pradesh, Bihar, Maharashtra, Gujarat, Andhra Pradesh, Telangana, Kerala, Punjab, Odisha, Chhattisgarh)",
+    "org": "National Career Service (NCS) and Model Career Centres, Ministry of Labour & Employment, Government of India",
     "fmt": "Hybrid",
     "fee": "Free for employers",
     "regClose": "Rolling",
-    "url": "https://www.ncs.gov.in/",
-    "lastVerified": "2026-08-27"
+    "url": "https://www.ncs.gov.in",
+    "lastVerified": "2026-08-27",
+    "source": "https://dge.gov.in/sites/default/files/2026-05/NCS_E-Newsletter_April_2026.pdf"
   },
   {
     "id": "auto-45",
