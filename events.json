@@ -477,6 +477,19 @@
     "lastVerified": "2026-12-01"
   },
   {
+    "id": "auto-85",
+    "name": "Chennai Freshers Job Mela (Freshers Job Fair.IN)",
+    "date": "2027-01-09",
+    "region": "DMI College of Engineering, NH4, Palanchur, Chennai, Tamil Nadu (South India)",
+    "org": "Freshers Job Fair.IN",
+    "fmt": "Physical (walk-in registration 8:00 AM – 2:00 PM)",
+    "fee": "",
+    "regClose": "",
+    "url": "https://freshersjobfair.in/chennai",
+    "source": "https://freshersjobfair.in/chennai",
+    "lastVerified": "2026-12-05"
+  },
+  {
     "id": "auto-77",
     "name": "NextGen Career Connect Employment Fair 2027 (building materials industry)",
     "date": "2027-01-16 to 2027-01-17",
@@ -501,6 +514,19 @@
     "url": "https://jaipur2go.in/event/bharat-renewable-job-fair-2nd-edition-20270129-f069b1",
     "source": "https://jaipur2go.in/event/bharat-renewable-job-fair-2nd-edition-20270129-f069b1",
     "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "auto-86",
+    "name": "Bangalore Freshers Job Mela (Freshers Job Fair.IN)",
+    "date": "2027-01-30",
+    "region": "East West College of Management, BEL Layout, Phase 2, Bedarahalli, Bengaluru, Karnataka (South India)",
+    "org": "Freshers Job Fair.IN",
+    "fmt": "Physical (walk-in registration 8:00 AM – 2:00 PM)",
+    "fee": "",
+    "regClose": "",
+    "url": "https://freshersjobfair.in/bangalore",
+    "source": "https://freshersjobfair.in/bangalore",
+    "lastVerified": "2026-12-05"
   },
   {
     "id": "auto-82",
@@ -840,19 +866,6 @@
     "lastVerified": "2026-09-04"
   },
   {
-    "id": "e5",
-    "name": "NCS / Model Career Centre Job Fairs and Placement Drives (recurring monthly fairs across states; calendar published on NCS portal)",
-    "date": "Recurring — check portal",
-    "region": "Pan-India multi-state (NCS/Model Career Centres; newsletter lists fairs in Uttar Pradesh, Bihar, Maharashtra, Gujarat, Andhra Pradesh, Telangana, Kerala, Punjab, Odisha, Chhattisgarh)",
-    "org": "National Career Service (NCS) and Model Career Centres, Ministry of Labour & Employment, Government of India",
-    "fmt": "Hybrid",
-    "fee": "Free for employers",
-    "regClose": "Rolling",
-    "url": "https://www.ncs.gov.in",
-    "lastVerified": "2026-08-27",
-    "source": "https://dge.gov.in/sites/default/files/2026-05/NCS_E-Newsletter_April_2026.pdf"
-  },
-  {
     "id": "auto-45",
     "name": "NCS Employment Fair / National Career Service Job Fairs (district-level, year-round)",
     "date": "Recurring — check portal",
@@ -1020,6 +1033,19 @@
     "url": "https://detjob.bihar.gov.in/home",
     "source": "https://biharhelp.in/bihar-rojgar-mela-2026",
     "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "e5",
+    "name": "NCS Employment Fair / NCS Job Fair / NCS Rozgar Mela 2026 (district-level fairs across India)",
+    "date": "Recurring — check portal (registration window stated as 2026-01-01 to 2026-12-31)",
+    "region": "Pan India — 28 states and 8 union territories",
+    "org": "Ministry of Labour and Employment, Government of India (National Career Service)",
+    "fmt": "Physical (district job fairs) with online registration",
+    "fee": "Free for employers",
+    "regClose": "2026-12-31",
+    "url": "https://www.ncs.gov.in",
+    "lastVerified": "2026-08-27",
+    "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration"
   },
   {
     "id": "e10",
