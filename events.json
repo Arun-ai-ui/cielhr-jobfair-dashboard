@@ -373,6 +373,32 @@
     "lastVerified": "2026-12-03"
   },
   {
+    "id": "auto-88",
+    "name": "Mega Job Fair exclusively for Ex-Servicemen",
+    "date": "2026-12-11",
+    "region": "Coimbatore, Tamil Nadu",
+    "org": "Coimbatore District Administration",
+    "fmt": "physical",
+    "fee": null,
+    "regClose": null,
+    "url": "https://www.esmhire.com",
+    "source": "https://coimbatore.nic.in/mega-job-fair-exclusively-for-ex-servicemen-to-be-held-in-coimbatore-on-december-11-2026",
+    "lastVerified": "2026-12-06"
+  },
+  {
+    "id": "auto-87",
+    "name": "Mega Job Mela 2026 – Palakkad",
+    "date": "2026-12-11",
+    "region": "Palakkad, Kerala",
+    "org": "The research did not find specific data on the organizer.",
+    "fmt": "physical",
+    "fee": null,
+    "regClose": null,
+    "url": "https://www.facebook.com/trivandrumdiaries.in/posts/mega-job-mela-2026-palakkad-kerala-70-companies-participating-walk-in-job-fair-v/1436502555352992",
+    "source": "https://www.facebook.com/trivandrumdiaries.in/posts/mega-job-mela-2026-palakkad-kerala-70-companies-participating-walk-in-job-fair-v/1436502555352992",
+    "lastVerified": "2026-12-06"
+  },
+  {
     "id": "auto-59",
     "name": "HackerX - Chennai (tech hiring event for employers and engineers)",
     "date": "2026-12-17",
@@ -501,6 +527,19 @@
     "url": "https://www.meetgrow.in/events/nextgen-career-connect-employment-fair-2027",
     "source": "https://www.meetgrow.in/events/nextgen-career-connect-employment-fair-2027",
     "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "auto-89",
+    "name": "Ranchi Career Carnival 2027",
+    "date": "2027-01-24",
+    "region": "Ranchi, Jharkhand",
+    "org": "The research did not find specific data on the organizer.",
+    "fmt": "physical",
+    "fee": null,
+    "regClose": null,
+    "url": "https://www.facebook.com/100091950257569/posts/-ranchi-career-carnival-2027a-grand-multi-college-mega-job-fairconnecting-talent/1098125146595817",
+    "source": "https://www.facebook.com/100091950257569/posts/-ranchi-career-carnival-2027a-grand-multi-college-mega-job-fairconnecting-talent/1098125146595817",
+    "lastVerified": "2026-12-06"
   },
   {
     "id": "auto-78",
@@ -682,6 +721,19 @@
     "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=APSSDC-Job-Mela&key=134151174134",
     "source": "https://mybharat.gov.in/vo/pages/event_detail?event_name=APSSDC-Job-Mela&key=134151174134",
     "lastVerified": "2026-10-08"
+  },
+  {
+    "id": "auto-90",
+    "name": "Bharat Jobs Fair 2027",
+    "date": "Recurring — check portal",
+    "region": "India",
+    "org": "Bharat Jobs Fair",
+    "fmt": null,
+    "fee": null,
+    "regClose": null,
+    "url": "https://bharatjobsfair.com/employers",
+    "source": "https://bharatjobsfair.com/employers",
+    "lastVerified": "2026-12-06"
   },
   {
     "id": "auto-31",
@@ -879,6 +931,19 @@
     "lastVerified": "2026-10-05"
   },
   {
+    "id": "e5",
+    "name": "NCS Job Fair 2026 at NICS, Noida",
+    "date": "Recurring — check portal",
+    "region": "Noida, Uttar Pradesh",
+    "org": "National Career Service (NCS)",
+    "fmt": "physical",
+    "fee": "Free for employers",
+    "regClose": "2026-12-31",
+    "url": "https://www.ncs.gov.in",
+    "lastVerified": "2026-08-27",
+    "source": "https://www.facebook.com/NationalCareerService/posts/join-the-ncs-job-fair-2026-at-nics-noida-to-explore-job-openings-and-connect-wit/1814407914024568"
+  },
+  {
     "id": "auto-32",
     "name": "NIELIT Ropar Job Fair 2026",
     "date": "Recurring — check portal",
@@ -906,14 +971,14 @@
   },
   {
     "id": "auto-83",
-    "name": "Niyukthi Job Fest 2026 (Kerala district job fairs)",
+    "name": "Niyukthi Job Fest",
     "date": "Recurring — check portal",
-    "region": "Kerala (held regularly across districts)",
-    "org": "Kerala Department of Employment (district employment exchanges and employability centres)",
+    "region": "Kerala",
+    "org": "Department of Employment, Government of Kerala",
     "fmt": "Not specified in source",
     "fee": "",
     "regClose": "",
-    "url": "https://privatejobs.employment.kerala.gov.in/",
+    "url": "https://privatejobs.employment.kerala.gov.in",
     "source": "https://sarkariyojana.com/niyukthi-job-fest",
     "lastVerified": "2026-12-03"
   },
@@ -968,6 +1033,19 @@
     "url": "https://dect.assam.gov.in/portlets/job-mela-rojgar-mela-job-fair",
     "source": "https://dect.assam.gov.in/portlets/job-mela-rojgar-mela-job-fair",
     "lastVerified": "2026-09-02"
+  },
+  {
+    "id": "auto-91",
+    "name": "Rozgaar Bharti Melo",
+    "date": "Recurring — check portal",
+    "region": "Gujarat",
+    "org": "Directorate of Employment & Training (DET), Gujarat",
+    "fmt": null,
+    "fee": "Free",
+    "regClose": null,
+    "url": "https://employment.gujarat.gov.in",
+    "source": "https://portal.digitalgujaratscholarships.com/gujarat-rozgaar-portal",
+    "lastVerified": "2026-12-06"
   },
   {
     "id": "auto-55",
@@ -1033,19 +1111,6 @@
     "url": "https://detjob.bihar.gov.in/home",
     "source": "https://biharhelp.in/bihar-rojgar-mela-2026",
     "lastVerified": "2026-12-01"
-  },
-  {
-    "id": "e5",
-    "name": "NCS Employment Fair / NCS Job Fair / NCS Rozgar Mela 2026 (district-level fairs across India)",
-    "date": "Recurring — check portal (registration window stated as 2026-01-01 to 2026-12-31)",
-    "region": "Pan India — 28 states and 8 union territories",
-    "org": "Ministry of Labour and Employment, Government of India (National Career Service)",
-    "fmt": "Physical (district job fairs) with online registration",
-    "fee": "Free for employers",
-    "regClose": "2026-12-31",
-    "url": "https://www.ncs.gov.in",
-    "lastVerified": "2026-08-27",
-    "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration"
   },
   {
     "id": "e10",
