@@ -399,6 +399,19 @@
     "lastVerified": "2026-12-06"
   },
   {
+    "id": "auto-93",
+    "name": "GoJobSync Mega Job Fair 2026 (employer enrollment / stall booking)",
+    "date": "2026-12-12",
+    "region": "Chennai, Tamil Nadu (Dr. M.G.R. University)",
+    "org": "GoJobSync (IT & engineering job portal)",
+    "fmt": "Physical",
+    "fee": "Employer booth fee not stated in findings (paid packages listed without prices); jobseeker pass ₹99 + 18% GST",
+    "regClose": "",
+    "url": "https://www.gojobsync.com/employer/mega-job-fair/register",
+    "source": "https://www.gojobsync.com/employer/mega-job-fair/register",
+    "lastVerified": "2026-12-07"
+  },
+  {
     "id": "auto-59",
     "name": "HackerX - Chennai (tech hiring event for employers and engineers)",
     "date": "2026-12-17",
@@ -449,6 +462,32 @@
     "url": "https://rojgaarsangam.up.gov.in/RojgaarMela.aspx",
     "source": "https://rojgaarsangam.up.gov.in/RojgaarMela.aspx",
     "lastVerified": "2026-12-04"
+  },
+  {
+    "id": "auto-94",
+    "name": "MEGA MEET'26 – Pan India Hybrid Job Fair",
+    "date": "2026-12-18 & 2026-12-19",
+    "region": "Pan India (online & offline)",
+    "org": "Vedavyasa Institute of Technology in association with Hire You Soon",
+    "fmt": "Hybrid",
+    "fee": "Free (100% free participation)",
+    "regClose": "",
+    "url": "https://www.facebook.com/groups/644731672677375/posts/2647971659020023",
+    "source": "https://www.facebook.com/groups/644731672677375/posts/2647971659020023",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "auto-97",
+    "name": "Tamil Nadu Private Sector Mega Job Fair — Namakkal",
+    "date": "2026-12-19",
+    "region": "Namakkal, Tamil Nadu",
+    "org": "Department of Employment and Training, Government of Tamil Nadu, with district administration and District Employment and Career Guidance Centre",
+    "fmt": "Physical",
+    "fee": "Free entry for candidates; employer fee not stated",
+    "regClose": "",
+    "url": "https://tnprivatejobs.tn.gov.in",
+    "source": "https://rojgarpath.com/tamil-nadu-job-fair-nov-dec-2026; https://careerstn.com/tamil-nadu-mega-job-fair-december-2026",
+    "lastVerified": "2026-12-07"
   },
   {
     "id": "auto-63",
@@ -529,6 +568,19 @@
     "lastVerified": "2026-12-01"
   },
   {
+    "id": "auto-96",
+    "name": "NEXTGEN CAREER CONNECT – Employment Fair",
+    "date": "2027-01-17",
+    "region": "Delhi / Delhi NCR (10:00 AM – 5:00 PM)",
+    "org": "Industrial Front and Building Material Employees Association of India",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://www.facebook.com/manish.malhotra.372/posts/nextgen-career-connect-employment-fair-date-17-january-2027-sunday-time-1000-am-/29011358181821826",
+    "source": "https://www.facebook.com/manish.malhotra.372/posts/nextgen-career-connect-employment-fair-date-17-january-2027-sunday-time-1000-am-/29011358181821826",
+    "lastVerified": "2026-12-07"
+  },
+  {
     "id": "auto-89",
     "name": "Ranchi Career Carnival 2027",
     "date": "2027-01-24",
@@ -592,6 +644,19 @@
     "url": "https://www.airmeet.com/hub/blog/global-job-fairs-and-career-events-2026-2027",
     "source": "https://www.airmeet.com/hub/blog/global-job-fairs-and-career-events-2026-2027",
     "lastVerified": "2026-11-12"
+  },
+  {
+    "id": "auto-92",
+    "name": "DGR Job Fair (All Ranks) — Shillong",
+    "date": "2027-03-26",
+    "region": "Shillong, Meghalaya",
+    "org": "Directorate General Resettlement (DGR), Ministry of Defence, Government of India",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://dgrindia.gov.in/Content2/job%20fair/job-fair-all-ranks",
+    "source": "https://dgrindia.gov.in/Content2/job%20fair/job-fair-all-ranks",
+    "lastVerified": "2026-12-07"
   },
   {
     "id": "auto-68",
@@ -670,6 +735,19 @@
     "url": "https://esmhire.com",
     "source": "https://www.facebook.com/dgrindia/posts/dgr-job-fairs-december-2026-new-cities-new-opportunities-a-promising-month-ahead/1215684351240702",
     "lastVerified": "2026-12-03"
+  },
+  {
+    "id": "auto-98",
+    "name": "MP Mega Job Fair (proposed) — Nipuna / Buy Desi",
+    "date": "January 2027 (exact date not published)",
+    "region": "Madhya Pradesh",
+    "org": "Nipuna Human Development Society with Buy Desi (proposal discussed with MP Higher Education Minister)",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://www.facebook.com/NipunaHDS1/posts/nipuna-enters-madhya-pradesh-a-proud-milestone-in-our-journey-towards-empowering/1683062333530962",
+    "source": "https://www.facebook.com/NipunaHDS1/posts/nipuna-enters-madhya-pradesh-a-proud-milestone-in-our-journey-towards-empowering/1683062333530962",
+    "lastVerified": "2026-12-07"
   },
   {
     "id": "auto-61",
@@ -814,6 +892,19 @@
     "lastVerified": "2026-09-04"
   },
   {
+    "id": "auto-64",
+    "name": "Maharashtra Rojgar Melava 2026 – district-wise job fairs (MahaSwayam)",
+    "date": "Recurring — check portal",
+    "region": "Maharashtra (multiple districts, e.g. Gondia, Sangli, Yavatmal, Nandurbar, Mumbai, Dhule, Bhandara, Ahmednagar)",
+    "org": "MahaSwayam, Government of Maharashtra",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://rojgar.mahaswayam.gov.in",
+    "source": "https://mahabharti.in/rojgar-melave",
+    "lastVerified": "2026-11-11"
+  },
+  {
     "id": "auto-23",
     "name": "Maharashtra Statewide Job Fair Programme 2026",
     "date": "Recurring — check portal",
@@ -825,19 +916,6 @@
     "url": "https://www.freepressjournal.in/mumbai/maharashtra-to-organise-1000-job-fairs-across-state-from-april-2026-to-boost-youth-employment",
     "source": "https://www.freepressjournal.in/mumbai/maharashtra-to-organise-1000-job-fairs-across-state-from-april-2026-to-boost-youth-employment",
     "lastVerified": "2026-09-01"
-  },
-  {
-    "id": "auto-64",
-    "name": "Mahaswayam Rojgar Melava - district-wise job fairs across Maharashtra",
-    "date": "Recurring — check portal",
-    "region": "Maharashtra (all districts, incl. Pune, Mumbai, Nashik, Nagpur, Aurangabad, Kolhapur, Palghar, Nandurbar, Yavatmal, Dhule, Bhandara, Jalna)",
-    "org": "MahaSwayam (rojgar.mahaswayam.gov.in)",
-    "fmt": "Physical (district-wise)",
-    "fee": "",
-    "regClose": "",
-    "url": "https://rojgar.mahaswayam.gov.in",
-    "source": "https://mahabharti.in/rojgar-melave",
-    "lastVerified": "2026-11-11"
   },
   {
     "id": "auto-38",
@@ -932,12 +1010,12 @@
   },
   {
     "id": "e5",
-    "name": "NCS Job Fair 2026 at NICS, Noida",
+    "name": "NCS Job Fair 2026 at NICS, Noida (held every Friday)",
     "date": "Recurring — check portal",
-    "region": "Noida, Uttar Pradesh",
-    "org": "National Career Service (NCS)",
-    "fmt": "physical",
-    "fee": "Free for employers",
+    "region": "Noida, Uttar Pradesh (A-49, Block A, Industrial Area, Sector 62)",
+    "org": "National Career Service (NCS), Ministry of Labour & Employment, Government of India, with NICS",
+    "fmt": "Physical (every Friday, 10:00 AM – 3:00 PM)",
+    "fee": "Free (NCS states its services are \"All free, always\")",
     "regClose": "2026-12-31",
     "url": "https://www.ncs.gov.in",
     "lastVerified": "2026-08-27",
@@ -971,11 +1049,11 @@
   },
   {
     "id": "auto-83",
-    "name": "Niyukthi Job Fest",
+    "name": "Niyukthi Job Fest 2026 (Kerala state job fair programme, district-wise)",
     "date": "Recurring — check portal",
-    "region": "Kerala",
+    "region": "Kerala (districts incl. Thiruvananthapuram, Kollam, Alappuzha, Pathanamthitta)",
     "org": "Department of Employment, Government of Kerala",
-    "fmt": "Not specified in source",
+    "fmt": "Physical",
     "fee": "",
     "regClose": "",
     "url": "https://privatejobs.employment.kerala.gov.in",
@@ -1046,6 +1124,19 @@
     "url": "https://employment.gujarat.gov.in",
     "source": "https://portal.digitalgujaratscholarships.com/gujarat-rozgaar-portal",
     "lastVerified": "2026-12-06"
+  },
+  {
+    "id": "auto-95",
+    "name": "UP Rojgar Mela 2026 – district-wise job fairs (Rojgar Sangam portal)",
+    "date": "Recurring — check portal",
+    "region": "Uttar Pradesh (multiple districts)",
+    "org": "Uttar Pradesh Employment Office (Sewayojan Vibhag), Government of Uttar Pradesh",
+    "fmt": "Physical",
+    "fee": "Free for candidates; employer fee not stated",
+    "regClose": "",
+    "url": "https://sewayojan.up.nic.in",
+    "source": "https://jobshouter.com/up-rojgar-mela-2026",
+    "lastVerified": "2026-12-07"
   },
   {
     "id": "auto-55",
