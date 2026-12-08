@@ -360,6 +360,19 @@
     "lastVerified": "2026-12-01"
   },
   {
+    "id": "e5",
+    "name": "Special Job Fair for Delivery Partner Roles (NCS in collaboration with Swiggy Ltd.)",
+    "date": "2026-12-08",
+    "region": "Noida, Uttar Pradesh (North India)",
+    "org": "National Career Service (NCS) with Swiggy Ltd.; organised by MCC/E2E Career Lounge, National Institute for Career Service (NICS), Noida",
+    "fmt": "Physical (NICS, A-49, Block A, Industrial Area, Sector 62, Noida, Uttar Pradesh – 201309)",
+    "fee": "Free (NCS states its services are \"All free, always\")",
+    "regClose": "2026-12-31",
+    "url": "https://www.ncs.gov.in",
+    "lastVerified": "2026-08-27",
+    "source": "https://www.instagram.com/nicsgov?hl=en"
+  },
+  {
     "id": "auto-80",
     "name": "Rozgar Mela 2026 Job Fair — Lloyd Institute of Engineering & Technology (LIET), Greater Noida",
     "date": "2026-12-09",
@@ -531,10 +544,10 @@
   {
     "id": "auto-76",
     "name": "The National Job Fair 2.0",
-    "date": "2027-01-08 to 2027-01-09",
-    "region": "New Delhi (NSIC Exhibition Complex, Okhla), Delhi NCR",
-    "org": "Not verified in findings — announced via a single Instagram post; organiser unconfirmed",
-    "fmt": "Physical",
+    "date": "2027-01-08",
+    "region": "Okhla, New Delhi (North India)",
+    "org": "The research could not verify the organiser from the available source",
+    "fmt": "Physical (NSIC Exhibition Complex, Okhla, New Delhi); two-day event 8–9 January 2027",
     "fee": "",
     "regClose": "",
     "url": "https://www.instagram.com/p/DRCXP3tkfCP",
@@ -569,11 +582,11 @@
   },
   {
     "id": "auto-96",
-    "name": "NEXTGEN CAREER CONNECT – Employment Fair",
+    "name": "NextGen Career Connect – Employment Fair",
     "date": "2027-01-17",
-    "region": "Delhi / Delhi NCR (10:00 AM – 5:00 PM)",
-    "org": "Industrial Front and Building Material Employees Association of India",
-    "fmt": "Physical",
+    "region": "Delhi (venue not specified in source; event tagged #JobFairDelhi and #DelhiJobs)",
+    "org": "Industrial Front and Building Material Employees Association Of India",
+    "fmt": "Physical (10:00 AM – 5:00 PM; venue not stated in source)",
     "fee": "",
     "regClose": "",
     "url": "https://www.facebook.com/manish.malhotra.372/posts/nextgen-career-connect-employment-fair-date-17-january-2027-sunday-time-1000-am-/29011358181821826",
@@ -646,12 +659,25 @@
     "lastVerified": "2026-11-12"
   },
   {
+    "id": "auto-99",
+    "name": "Mega Job Fair 2027 – Neotech Campus, Vadodara (Rojgar Setu with District Employment Exchange)",
+    "date": "2027-02-19",
+    "region": "Vadodara, Gujarat (West India)",
+    "org": "Rojgar Setu, in collaboration with District Employment Exchange",
+    "fmt": "Physical (Neotech Campus, Vadodara)",
+    "fee": "",
+    "regClose": "",
+    "url": "https://www.instagram.com/p/DUVSesEDUhx?hl=en",
+    "source": "https://www.instagram.com/p/DUVSesEDUhx?hl=en",
+    "lastVerified": "2026-12-08"
+  },
+  {
     "id": "auto-92",
-    "name": "DGR Job Fair (All Ranks) — Shillong",
+    "name": "DGR Job Fair – Shillong",
     "date": "2027-03-26",
-    "region": "Shillong, Meghalaya",
+    "region": "Shillong, Meghalaya (Northeast India)",
     "org": "Directorate General Resettlement (DGR), Ministry of Defence, Government of India",
-    "fmt": "Physical",
+    "fmt": "Physical (venue-based)",
     "fee": "",
     "regClose": "",
     "url": "https://dgrindia.gov.in/Content2/job%20fair/job-fair-all-ranks",
@@ -737,6 +763,19 @@
     "lastVerified": "2026-12-03"
   },
   {
+    "id": "auto-102",
+    "name": "MP Mega Job Fair (employment, self-employment and apprenticeship opportunities)",
+    "date": "January 2027 (exact date not published in source)",
+    "region": "Bhopal, Madhya Pradesh (Central India)",
+    "org": "The research could not verify the organiser from the available source",
+    "fmt": "The research did not find the event format specified",
+    "fee": "",
+    "regClose": "",
+    "url": "https://www.instagram.com/p/DeZzq6zBdH0",
+    "source": "https://www.instagram.com/p/DeZzq6zBdH0",
+    "lastVerified": "2026-12-08"
+  },
+  {
     "id": "auto-98",
     "name": "MP Mega Job Fair (proposed) — Nipuna / Buy Desi",
     "date": "January 2027 (exact date not published)",
@@ -761,19 +800,6 @@
     "url": "https://www.facebook.com/dgrindia/posts/dgr-job-fairs-november-2026new-cities-new-opportunities-a-promising-month-aheadt/1188131407329330",
     "source": "https://www.facebook.com/dgrindia/posts/dgr-job-fairs-november-2026new-cities-new-opportunities-a-promising-month-aheadt/1188131407329330",
     "lastVerified": "2026-11-10"
-  },
-  {
-    "id": "auto-49",
-    "name": "International Job Fair Bengaluru (postponed - new dates to be announced)",
-    "date": "Postponed - new dates to be announced",
-    "region": "Bengaluru, Karnataka",
-    "org": "Government of Karnataka initiative (KVTSDC), with foreign employers from GCC and Europe",
-    "fmt": "Physical (venue to be announced)",
-    "fee": "Free of cost - no registration or placement fees",
-    "regClose": "Registrations will reopen soon; date not published",
-    "url": "https://bengaluruinternationaljobfair.com",
-    "source": "https://bengaluruinternationaljobfair.com",
-    "lastVerified": "2026-10-08"
   },
   {
     "id": "e7",
@@ -804,9 +830,9 @@
     "id": "auto-90",
     "name": "Bharat Jobs Fair 2027",
     "date": "Recurring — check portal",
-    "region": "India",
+    "region": "Pan-India (colleges and institutions across India)",
     "org": "Bharat Jobs Fair",
-    "fmt": null,
+    "fmt": "The research did not find the event format specified",
     "fee": null,
     "regClose": null,
     "url": "https://bharatjobsfair.com/employers",
@@ -838,6 +864,19 @@
     "url": "https://www.linkedin.com/posts/odisha-skill-development-authority-78a93618b_the-district-level-mega-job-fair-2026-organized-activity-7426531996228804608-5gmv",
     "source": "https://www.linkedin.com/posts/odisha-skill-development-authority-78a93618b_the-district-level-mega-job-fair-2026-organized-activity-7426531996228804608-5gmv",
     "lastVerified": "2026-11-09"
+  },
+  {
+    "id": "auto-101",
+    "name": "District-level recruitment fairs and offer-letter distribution – Navsari district (event management tender 2026-2027)",
+    "date": "Recurring — check portal",
+    "region": "Navsari, Gujarat (West India)",
+    "org": "District Employment Exchange Office, Navsari, under the Labour, Skill Development and Employment Department, Government of Gujarat (office of the Director of Employment)",
+    "fmt": "Physical (district-level events planned regularly throughout the year)",
+    "fee": "",
+    "regClose": "",
+    "url": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH%2F2026%2FAug%2FGEM_2026_B_7945708%2FCLM0010%2FDLJFATC_70b3fc54-bfa6-46a2-a56f1787294102740_DEE-EMP-NAV-BC.pdf",
+    "source": "https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH%2F2026%2FAug%2FGEM_2026_B_7945708%2FCLM0010%2FDLJFATC_70b3fc54-bfa6-46a2-a56f1787294102740_DEE-EMP-NAV-BC.pdf",
+    "lastVerified": "2026-12-08"
   },
   {
     "id": "auto-29",
@@ -877,6 +916,19 @@
     "url": "https://www.newindianexpress.com/states/karnataka/2025/Nov/22/karnataka-to-host-first-international-job-fair-in-bengaluru-for-skilled-workers-in-jan-2026",
     "source": "https://www.newindianexpress.com/states/karnataka/2025/Nov/22/karnataka-to-host-first-international-job-fair-in-bengaluru-for-skilled-workers-in-jan-2026",
     "lastVerified": "2026-08-27"
+  },
+  {
+    "id": "auto-100",
+    "name": "JobUtsav Yatra – multi-city editions (Mumbai, Bengaluru, Hyderabad, Chennai, Pune, Kolkata, Ahmedabad)",
+    "date": "Recurring — check portal",
+    "region": "Mumbai, Bengaluru, Hyderabad, Chennai, Pune, Kolkata, Ahmedabad (West, South and East India)",
+    "org": "JobUtsav",
+    "fmt": "The research did not find the event format specified; dates listed as 'to be announced / coming soon'",
+    "fee": "",
+    "regClose": "",
+    "url": "https://jobutsav.com",
+    "source": "https://jobutsav.com",
+    "lastVerified": "2026-12-08"
   },
   {
     "id": "auto-30",
@@ -1009,19 +1061,6 @@
     "lastVerified": "2026-10-05"
   },
   {
-    "id": "e5",
-    "name": "NCS Job Fair 2026 at NICS, Noida (held every Friday)",
-    "date": "Recurring — check portal",
-    "region": "Noida, Uttar Pradesh (A-49, Block A, Industrial Area, Sector 62)",
-    "org": "National Career Service (NCS), Ministry of Labour & Employment, Government of India, with NICS",
-    "fmt": "Physical (every Friday, 10:00 AM – 3:00 PM)",
-    "fee": "Free (NCS states its services are \"All free, always\")",
-    "regClose": "2026-12-31",
-    "url": "https://www.ncs.gov.in",
-    "lastVerified": "2026-08-27",
-    "source": "https://www.facebook.com/NationalCareerService/posts/join-the-ncs-job-fair-2026-at-nics-noida-to-explore-job-openings-and-connect-wit/1814407914024568"
-  },
-  {
     "id": "auto-32",
     "name": "NIELIT Ropar Job Fair 2026",
     "date": "Recurring — check portal",
@@ -1049,15 +1088,15 @@
   },
   {
     "id": "auto-83",
-    "name": "Niyukthi Job Fest 2026 (Kerala state job fair programme, district-wise)",
+    "name": "Niyukthi Job Fest 2026 (Kerala district job fairs)",
     "date": "Recurring — check portal",
-    "region": "Kerala (districts incl. Thiruvananthapuram, Kollam, Alappuzha, Pathanamthitta)",
+    "region": "Kerala – held regularly in different districts (Thiruvananthapuram, Kollam, Alappuzha, Pathanamthitta among those listed)",
     "org": "Department of Employment, Government of Kerala",
-    "fmt": "Physical",
+    "fmt": "The research did not find the event format specified; registration online at privatejobs.employment.kerala.gov.in",
     "fee": "",
     "regClose": "",
     "url": "https://privatejobs.employment.kerala.gov.in",
-    "source": "https://sarkariyojana.com/niyukthi-job-fest",
+    "source": "https://sarkariyojana.com/niyukthi-job-fest?noamp=mobile",
     "lastVerified": "2026-12-03"
   },
   {
@@ -1127,11 +1166,11 @@
   },
   {
     "id": "auto-95",
-    "name": "UP Rojgar Mela 2026 – district-wise job fairs (Rojgar Sangam portal)",
+    "name": "UP Rojgar Mela (district-wise job fairs under Sewayojan Vibhag / Rojgar Sangam portal)",
     "date": "Recurring — check portal",
-    "region": "Uttar Pradesh (multiple districts)",
-    "org": "Uttar Pradesh Employment Office (Sewayojan Vibhag), Government of Uttar Pradesh",
-    "fmt": "Physical",
+    "region": "Uttar Pradesh – district-wise (e.g., Muzaffarnagar, Bhadohi, Shamli, Ayodhya, Jhansi, Lucknow, Kanpur Nagar, Varanasi, Prayagraj)",
+    "org": "Uttar Pradesh Employment Office (Sewayojan Vibhag); registration via sewayojan.up.nic.in",
+    "fmt": "Physical (district venues); some editions online (e.g., Pratapgarh online Rojgar Mela)",
     "fee": "Free for candidates; employer fee not stated",
     "regClose": "",
     "url": "https://sewayojan.up.nic.in",
@@ -1250,6 +1289,32 @@
     "regClose": "Rolling",
     "url": "https://www.rojgarstudies.com/up-rojgar-mela-june-2026-recruitment/",
     "lastVerified": "2026-08-27"
+  },
+  {
+    "id": "auto-103",
+    "name": "Mega Divisional-Level Job Fair 2026 – St Aloysius, Mangaluru (over 11,000 job openings)",
+    "date": "The research did not find a published date",
+    "region": "Mangaluru, Dakshina Kannada, Karnataka (South India)",
+    "org": "St Aloysius (per source headline); hosting partners not specified in the excerpt",
+    "fmt": "Physical (Mangaluru; venue not specified in the excerpt)",
+    "fee": "",
+    "regClose": "",
+    "url": "https://www.daijiworld.com/news/newsDisplay?newsID=1336445",
+    "source": "https://www.daijiworld.com/news/newsDisplay?newsID=1336445",
+    "lastVerified": "2026-12-08"
+  },
+  {
+    "id": "auto-49",
+    "name": "International Job Fair – Bengaluru (Government of Karnataka initiative)",
+    "date": "To be announced shortly (no date published)",
+    "region": "Bengaluru, Karnataka (South India)",
+    "org": "Karnataka Vocational Training and Skill Development Corporation (KVTSDC), Government of Karnataka, under the Skill Development, Entrepreneurship and Livelihood Department",
+    "fmt": "Physical (venue to be announced); foreign employers from GCC and European countries",
+    "fee": "Free (no registration or placement fee for participation, counselling and employer interaction)",
+    "regClose": "Registrations will reopen soon; date not published",
+    "url": "https://bengaluruinternationaljobfair.com",
+    "source": "https://bengaluruinternationaljobfair.com",
+    "lastVerified": "2026-10-08"
   },
   {
     "id": "auto-71",
