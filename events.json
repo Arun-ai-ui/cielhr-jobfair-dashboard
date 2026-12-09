@@ -270,19 +270,6 @@
     "lastVerified": "2026-08-27"
   },
   {
-    "id": "auto-44",
-    "name": "Tamil Nadu Micro Job Fair",
-    "date": "2026-11-12",
-    "region": "Tamil Nadu, India",
-    "org": "TN Private Job Portal, Government of Tamil Nadu",
-    "fmt": "Physical",
-    "fee": "",
-    "regClose": "",
-    "url": "https://www.tnprivatejobs.tn.gov.in/Home/job_mela",
-    "source": "https://www.tnprivatejobs.tn.gov.in/Home/job_mela",
-    "lastVerified": "2026-10-02"
-  },
-  {
     "id": "auto-13",
     "name": "Job Fair in Hapur — ATMS Group of Institutions, Hapur Bypass",
     "date": "2026-11-26",
@@ -358,19 +345,6 @@
     "url": "https://www.bharatexpohub.com",
     "source": "https://www.bharatexpohub.com",
     "lastVerified": "2026-12-01"
-  },
-  {
-    "id": "e5",
-    "name": "Special Job Fair for Delivery Partner Roles (NCS in collaboration with Swiggy Ltd.)",
-    "date": "2026-12-08",
-    "region": "Noida, Uttar Pradesh (North India)",
-    "org": "National Career Service (NCS) with Swiggy Ltd.; organised by MCC/E2E Career Lounge, National Institute for Career Service (NICS), Noida",
-    "fmt": "Physical (NICS, A-49, Block A, Industrial Area, Sector 62, Noida, Uttar Pradesh – 201309)",
-    "fee": "Free (NCS states its services are \"All free, always\")",
-    "regClose": "2026-12-31",
-    "url": "https://www.ncs.gov.in",
-    "lastVerified": "2026-08-27",
-    "source": "https://www.instagram.com/nicsgov?hl=en"
   },
   {
     "id": "auto-80",
@@ -488,6 +462,19 @@
     "url": "https://www.facebook.com/groups/644731672677375/posts/2647971659020023",
     "source": "https://www.facebook.com/groups/644731672677375/posts/2647971659020023",
     "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "auto-44",
+    "name": "Tamil Nadu Private Sector Job Fair – Namakkal, Erode and Mayiladuthurai districts",
+    "date": "2026-12-19",
+    "region": "Namakkal, Erode and Mayiladuthurai districts, Tamil Nadu (South India)",
+    "org": "Department of Employment and Training, Tamil Nadu",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://www.tnprivatejobs.tn.gov.in/Home/job_mela",
+    "source": "https://careerstn.com/tamil-nadu-mega-job-fair-december-2026",
+    "lastVerified": "2026-10-02"
   },
   {
     "id": "auto-97",
@@ -633,19 +620,6 @@
     "lastVerified": "2026-12-05"
   },
   {
-    "id": "auto-82",
-    "name": "Bharat Jobs Fair 2027 (physical + hybrid hiring event; 500+ companies, 25,000+ jobs) — 15-17 February 2027",
-    "date": "2027-02-15",
-    "region": "Meerut/NCR, Uttar Pradesh (airmeet.com listing says Noida, Uttar Pradesh)",
-    "org": "Bharat Jobs Fair (bharatjobsfair.com)",
-    "fmt": "Hybrid",
-    "fee": "",
-    "regClose": "",
-    "url": "https://bharatjobsfair.com/home",
-    "source": "https://bharatjobsfair.com/home; https://www.airmeet.com/hub/blog/global-job-fairs-and-career-events-2026-2027",
-    "lastVerified": "2026-12-03"
-  },
-  {
     "id": "auto-66",
     "name": "Bharat Jobs Fair 2027",
     "date": "2027-02-15 to 2027-02-17",
@@ -673,11 +647,11 @@
   },
   {
     "id": "auto-92",
-    "name": "DGR Job Fair – Shillong",
+    "name": "DGR Job Fair – Shillong (for ex-servicemen: officers and JCO/ORs)",
     "date": "2027-03-26",
     "region": "Shillong, Meghalaya (Northeast India)",
     "org": "Directorate General Resettlement (DGR), Ministry of Defence, Government of India",
-    "fmt": "Physical (venue-based)",
+    "fmt": "Physical",
     "fee": "",
     "regClose": "",
     "url": "https://dgrindia.gov.in/Content2/job%20fair/job-fair-all-ranks",
@@ -760,6 +734,19 @@
     "regClose": "",
     "url": "https://esmhire.com",
     "source": "https://www.facebook.com/dgrindia/posts/dgr-job-fairs-december-2026-new-cities-new-opportunities-a-promising-month-ahead/1215684351240702",
+    "lastVerified": "2026-12-03"
+  },
+  {
+    "id": "auto-82",
+    "name": "Bharat Jobs Fair 2027 (multi-day hiring event with recruiter participation)",
+    "date": "Exact 2027 date not published in the findings",
+    "region": "Meerut / NCR, Uttar Pradesh (North India)",
+    "org": "Organizing entity not verified in the findings",
+    "fmt": "Hybrid (physical + hybrid hiring experience, per source)",
+    "fee": "",
+    "regClose": "",
+    "url": "https://bharatjobsfair.com/home",
+    "source": "https://bharatjobsfair.com/home",
     "lastVerified": "2026-12-03"
   },
   {
@@ -892,6 +879,19 @@
     "lastVerified": "2026-09-04"
   },
   {
+    "id": "auto-104",
+    "name": "Haryana District-Level Job Fairs / Saksham Yuva job fairs – December 2026 schedule",
+    "date": "Recurring — check portal",
+    "region": "Haryana (North India) – district-level venues not specified in the findings",
+    "org": "Directorate of Employment, Government of Haryana",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://hreyahs.gov.in/saksham/newsupdate/newsupdate_68.pdf",
+    "source": "https://hreyahs.gov.in/index.php",
+    "lastVerified": "2026-12-09"
+  },
+  {
     "id": "auto-54",
     "name": "Haryana Rojgar Mela (state-wide)",
     "date": "Recurring — check portal",
@@ -942,6 +942,19 @@
     "url": "https://www.newindianexpress.com/states/karnataka/2025/Nov/22/karnataka-to-host-first-international-job-fair-in-bengaluru-for-skilled-workers-in-jan-2026-2361238",
     "source": "https://www.newindianexpress.com/states/karnataka/2025/Nov/22/karnataka-to-host-first-international-job-fair-in-bengaluru-for-skilled-workers-in-jan-2026-2361238",
     "lastVerified": "2026-09-04"
+  },
+  {
+    "id": "auto-105",
+    "name": "Karnataka online job fairs on the Udyoga Setu portal (announced, to launch within six months of 2026-11-30)",
+    "date": "Recurring — check portal",
+    "region": "Karnataka (South India)",
+    "org": "Government of Karnataka (Department of Skill Development, Entrepreneurship and Livelihood; announced by Minister Sharan Prakash Patil)",
+    "fmt": "Online",
+    "fee": "",
+    "regClose": "",
+    "url": "https://timesofindia.indiatimes.com/city/mangaluru/karnataka-to-launch-online-job-fairs-on-udyoga-setu-within-six-months-linking-jobseekers-with-employers-across-india-and-abroad-patil-says/articleshow/136303542.cms",
+    "source": "https://timesofindia.indiatimes.com/city/mangaluru/karnataka-to-launch-online-job-fairs-on-udyoga-setu-within-six-months-linking-jobseekers-with-employers-across-india-and-abroad-patil-says/articleshow/136303542.cms",
+    "lastVerified": "2026-12-09"
   },
   {
     "id": "auto-64",
@@ -1059,6 +1072,19 @@
     "url": "https://rojgarsangam.in/ncs-employment-fair-online-registration",
     "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration",
     "lastVerified": "2026-10-05"
+  },
+  {
+    "id": "e5",
+    "name": "NCS Job Fair 2026 at NICS, Noida (held every Friday)",
+    "date": "Recurring — check portal",
+    "region": "A-49, Block A, Industrial Area, Sector 62, Noida, Uttar Pradesh (North India)",
+    "org": "National Career Service (NCS) / NICS, Government of India",
+    "fmt": "Physical",
+    "fee": "Free (NCS states its services are \"All free, always\")",
+    "regClose": "2026-12-31",
+    "url": "https://www.ncs.gov.in",
+    "lastVerified": "2026-08-27",
+    "source": "https://www.facebook.com/NationalCareerService/posts/join-the-ncs-job-fair-2026-at-nics-noida-to-explore-job-openings-and-connect-wit/1814407914024568"
   },
   {
     "id": "auto-32",
