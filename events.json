@@ -91,19 +91,6 @@
     "lastVerified": "2026-09-07"
   },
   {
-    "id": "auto-19",
-    "name": "Kaushal Mahotsav (Rozgar Mela) – Lucknow",
-    "date": "2026-09-17",
-    "region": "Lucknow, Uttar Pradesh",
-    "org": "NSDC in partnership with TSSC",
-    "fmt": "physical",
-    "fee": "",
-    "regClose": "",
-    "url": "https://telcojobs.in/jobfairlist.aspx",
-    "source": "https://telcojobs.in/jobfairlist.aspx",
-    "lastVerified": "2026-08-30"
-  },
-  {
     "id": "e3",
     "name": "The Great Chennai Job Fair 2026",
     "date": "2026-09-27",
@@ -386,17 +373,30 @@
     "lastVerified": "2026-12-06"
   },
   {
-    "id": "auto-93",
-    "name": "GoJobSync Mega Job Fair 2026 (employer enrollment / stall booking)",
+    "id": "auto-106",
+    "name": "Mega Job Fair 2026, Salem – 300+ participating companies (organiser not confirmed in the source; post title references Tamil Nadu Skill Development)",
     "date": "2026-12-12",
-    "region": "Chennai, Tamil Nadu (Dr. M.G.R. University)",
-    "org": "GoJobSync (IT & engineering job portal)",
+    "region": "Salem, Tamil Nadu",
+    "org": "The research did not verify the organiser; the source post title references Tamil Nadu Skill Development",
     "fmt": "Physical",
-    "fee": "Employer booth fee not stated in findings (paid packages listed without prices); jobseeker pass ₹99 + 18% GST",
+    "fee": "",
     "regClose": "",
-    "url": "https://www.gojobsync.com/employer/mega-job-fair/register",
-    "source": "https://www.gojobsync.com/employer/mega-job-fair/register",
-    "lastVerified": "2026-12-07"
+    "url": "https://www.instagram.com/p/DdjEV4uE7_T?hl=en",
+    "source": "https://www.instagram.com/p/DdjEV4uE7_T?hl=en",
+    "lastVerified": "2026-12-10"
+  },
+  {
+    "id": "auto-19",
+    "name": "Job Fair at Shree Institute of Progressive Studies, Indore – TSSC with PlacementHai",
+    "date": "2026-12-15",
+    "region": "Indore, Madhya Pradesh",
+    "org": "Telecom Sector Skill Council (TSSC) in collaboration with PlacementHai",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://telcojobs.in/jobfairlist.aspx",
+    "source": "https://telcojobs.in/jobfairlist.aspx",
+    "lastVerified": "2026-08-30"
   },
   {
     "id": "auto-59",
@@ -529,6 +529,19 @@
     "lastVerified": "2026-11-12"
   },
   {
+    "id": "auto-109",
+    "name": "Career and Placement event – Assam Skill Development Mission event calendar entry (limited details published)",
+    "date": "2027-01-05",
+    "region": "Assam",
+    "org": "Assam Skill Development Mission / Assam Skill, Employment & Entrepreneurship",
+    "fmt": "",
+    "fee": "",
+    "regClose": "",
+    "url": "https://asdm.assam.gov.in/event-created/day/2027-01-05",
+    "source": "https://asdm.assam.gov.in/event-created/day/2027-01-05",
+    "lastVerified": "2026-12-10"
+  },
+  {
     "id": "auto-76",
     "name": "The National Job Fair 2.0",
     "date": "2027-01-08",
@@ -647,9 +660,9 @@
   },
   {
     "id": "auto-92",
-    "name": "DGR Job Fair – Shillong (for ex-servicemen: officers and JCO/ORs)",
+    "name": "DGR Job Fair – Shillong (date marked tentative by DGR)",
     "date": "2027-03-26",
-    "region": "Shillong, Meghalaya (Northeast India)",
+    "region": "Shillong, Meghalaya",
     "org": "Directorate General Resettlement (DGR), Ministry of Defence, Government of India",
     "fmt": "Physical",
     "fee": "",
@@ -737,19 +750,6 @@
     "lastVerified": "2026-12-03"
   },
   {
-    "id": "auto-82",
-    "name": "Bharat Jobs Fair 2027 (multi-day hiring event with recruiter participation)",
-    "date": "Exact 2027 date not published in the findings",
-    "region": "Meerut / NCR, Uttar Pradesh (North India)",
-    "org": "Organizing entity not verified in the findings",
-    "fmt": "Hybrid (physical + hybrid hiring experience, per source)",
-    "fee": "",
-    "regClose": "",
-    "url": "https://bharatjobsfair.com/home",
-    "source": "https://bharatjobsfair.com/home",
-    "lastVerified": "2026-12-03"
-  },
-  {
     "id": "auto-102",
     "name": "MP Mega Job Fair (employment, self-employment and apprenticeship opportunities)",
     "date": "January 2027 (exact date not published in source)",
@@ -827,6 +827,19 @@
     "lastVerified": "2026-12-06"
   },
   {
+    "id": "auto-82",
+    "name": "Bharat Jobs Fair 2027 – Meerut/NCR (physical + hybrid; exact date not published)",
+    "date": "Recurring — check portal",
+    "region": "Meerut / NCR, Uttar Pradesh",
+    "org": "Bharat Jobs Fair (organiser details not specified in the source)",
+    "fmt": "Hybrid",
+    "fee": "",
+    "regClose": "",
+    "url": "https://bharatjobsfair.com/home",
+    "source": "https://bharatjobsfair.com/home",
+    "lastVerified": "2026-12-03"
+  },
+  {
     "id": "auto-31",
     "name": "Daman Employment Fair 2026",
     "date": "Recurring — check portal",
@@ -877,6 +890,19 @@
     "url": "https://www.marugujarat.in/2026/05/gandhinagar-mega-job-fair-2026-registration",
     "source": "https://www.marugujarat.in/2026/05/gandhinagar-mega-job-fair-2026-registration",
     "lastVerified": "2026-09-04"
+  },
+  {
+    "id": "auto-93",
+    "name": "GoJobSync Mega Job Fair 2026 – employer enrollment and stall booking (Chennai listed as location; no date published)",
+    "date": "Recurring — check portal",
+    "region": "Chennai, Tamil Nadu",
+    "org": "GoJobSync",
+    "fmt": "Physical",
+    "fee": "Employer booth fee not stated in findings (paid packages listed without prices); jobseeker pass ₹99 + 18% GST",
+    "regClose": "",
+    "url": "https://www.gojobsync.com/employer/mega-job-fair/register",
+    "source": "https://www.gojobsync.com/employer/mega-job-fair/register",
+    "lastVerified": "2026-12-07"
   },
   {
     "id": "auto-104",
@@ -1075,16 +1101,16 @@
   },
   {
     "id": "e5",
-    "name": "NCS Job Fair 2026 at NICS, Noida (held every Friday)",
+    "name": "NCS Job Fair 2026 at NICS Noida – held every Friday, 10:00 AM–3:00 PM",
     "date": "Recurring — check portal",
-    "region": "A-49, Block A, Industrial Area, Sector 62, Noida, Uttar Pradesh (North India)",
-    "org": "National Career Service (NCS) / NICS, Government of India",
+    "region": "Noida, Uttar Pradesh",
+    "org": "National Career Service (NCS) / Model Career Centre, National Institute for Career Service (NICS), Ministry of Labour and Employment",
     "fmt": "Physical",
     "fee": "Free (NCS states its services are \"All free, always\")",
     "regClose": "2026-12-31",
     "url": "https://www.ncs.gov.in",
     "lastVerified": "2026-08-27",
-    "source": "https://www.facebook.com/NationalCareerService/posts/join-the-ncs-job-fair-2026-at-nics-noida-to-explore-job-openings-and-connect-wit/1814407914024568"
+    "source": "https://x.com/NCSIndia/status/2128351018060779878"
   },
   {
     "id": "auto-32",
@@ -1178,12 +1204,25 @@
     "lastVerified": "2026-09-02"
   },
   {
-    "id": "auto-91",
-    "name": "Rozgaar Bharti Melo",
+    "id": "auto-107",
+    "name": "Rojgar Mela (Job Fair) – DNH & DD, with local industries and Daman Industries Association; no date published on the source page",
     "date": "Recurring — check portal",
-    "region": "Gujarat",
-    "org": "Directorate of Employment & Training (DET), Gujarat",
-    "fmt": null,
+    "region": "Dadra & Nagar Haveli and Daman & Diu (UT)",
+    "org": "Department of Industries, DNH & DD, with Daman Industries Association and other departments",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "http://www.dicdnhdd.in",
+    "source": "http://www.dicdnhdd.in",
+    "lastVerified": "2026-12-10"
+  },
+  {
+    "id": "auto-91",
+    "name": "Rozgaar Bharti Melo – district-level employment fairs with direct interviews and on-spot selection (schedule published weekly in Gujarat Rozgaar Samachar)",
+    "date": "Recurring — check portal",
+    "region": "Districts of Gujarat",
+    "org": "Employment and Training Department (DET), Government of Gujarat",
+    "fmt": "Physical",
     "fee": "Free",
     "regClose": null,
     "url": "https://employment.gujarat.gov.in",
@@ -1191,16 +1230,29 @@
     "lastVerified": "2026-12-06"
   },
   {
-    "id": "auto-95",
-    "name": "UP Rojgar Mela (district-wise job fairs under Sewayojan Vibhag / Rojgar Sangam portal)",
+    "id": "auto-108",
+    "name": "Telangana Skill Hub Job Fairs – employer registration open for job fairs (no upcoming date published on the page)",
     "date": "Recurring — check portal",
-    "region": "Uttar Pradesh – district-wise (e.g., Muzaffarnagar, Bhadohi, Shamli, Ayodhya, Jhansi, Lucknow, Kanpur Nagar, Varanasi, Prayagraj)",
-    "org": "Uttar Pradesh Employment Office (Sewayojan Vibhag); registration via sewayojan.up.nic.in",
-    "fmt": "Physical (district venues); some editions online (e.g., Pratapgarh online Rojgar Mela)",
+    "region": "Telangana",
+    "org": "Telangana State Skill Development Corporation (TSSDC)",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "http://www.tssdc.in/job-fair.php",
+    "source": "http://www.tssdc.in/job-fair.php",
+    "lastVerified": "2026-12-10"
+  },
+  {
+    "id": "auto-95",
+    "name": "UP Rojgar Mela – Monthly Mega Rojgar Mela at all 18 divisional headquarters",
+    "date": "Recurring — check portal",
+    "region": "18 divisional headquarters (Lucknow, Agra, Kanpur, Varanasi, Prayagraj, Meerut, Bareilly, Gorakhpur, Aligarh, Moradabad, Azamgarh, Jhansi, Chitrakoot, Devipatan, Faizabad, Saharanpur, Basti, Mirzapur), Uttar Pradesh",
+    "org": "Uttar Pradesh Employment Office (Sewayojan Vibhag)",
+    "fmt": "Physical",
     "fee": "Free for candidates; employer fee not stated",
     "regClose": "",
     "url": "https://sewayojan.up.nic.in",
-    "source": "https://jobshouter.com/up-rojgar-mela-2026",
+    "source": "https://rojgarsangam.in/up-sewayojan-portal-online-registration",
     "lastVerified": "2026-12-07"
   },
   {
