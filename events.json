@@ -477,6 +477,19 @@
     "lastVerified": "2026-11-11"
   },
   {
+    "id": "auto-97",
+    "name": "Tamil Nadu Mega Private Job Fair — Namakkal (District Employment and Career Guidance Centre)",
+    "date": "2026-12-19",
+    "region": "Namakkal, Tamil Nadu (South India)",
+    "org": "Department of Employment and Training, Government of Tamil Nadu with District Administration and District Employment and Career Guidance Centre",
+    "fmt": "Physical",
+    "fee": "Free (no entry fee)",
+    "regClose": "",
+    "url": "https://tnprivatejobs.tn.gov.in",
+    "source": "https://rojgarpath.com/tamil-nadu-job-fair-nov-dec-2026",
+    "lastVerified": "2026-12-07"
+  },
+  {
     "id": "auto-44",
     "name": "Tamil Nadu Private Sector Job Fair – Namakkal, Erode and Mayiladuthurai districts",
     "date": "2026-12-19",
@@ -488,19 +501,6 @@
     "url": "https://www.tnprivatejobs.tn.gov.in/Home/job_mela",
     "source": "https://careerstn.com/tamil-nadu-mega-job-fair-december-2026",
     "lastVerified": "2026-10-02"
-  },
-  {
-    "id": "auto-97",
-    "name": "Tamil Nadu Private Sector Mega Job Fair — Namakkal",
-    "date": "2026-12-19",
-    "region": "Namakkal, Tamil Nadu",
-    "org": "Department of Employment and Training, Government of Tamil Nadu, with district administration and District Employment and Career Guidance Centre",
-    "fmt": "Physical",
-    "fee": "Free entry for candidates; employer fee not stated",
-    "regClose": "",
-    "url": "https://tnprivatejobs.tn.gov.in",
-    "source": "https://rojgarpath.com/tamil-nadu-job-fair-nov-dec-2026; https://careerstn.com/tamil-nadu-mega-job-fair-december-2026",
-    "lastVerified": "2026-12-07"
   },
   {
     "id": "auto-63",
@@ -673,10 +673,10 @@
   },
   {
     "id": "auto-92",
-    "name": "DGR Job Fair – Shillong (date marked tentative by DGR)",
+    "name": "DGR Job Fair (tentative) — Shillong",
     "date": "2027-03-26",
-    "region": "Shillong, Meghalaya",
-    "org": "Directorate General Resettlement (DGR), Ministry of Defence, Government of India",
+    "region": "Shillong, Meghalaya (Northeast India)",
+    "org": "Directorate General Resettlement (DGR), Ministry of Defence — Job Fair Schedule 2026-2027",
     "fmt": "Physical",
     "fee": "",
     "regClose": "",
@@ -1100,6 +1100,19 @@
     "lastVerified": "2026-10-05"
   },
   {
+    "id": "e5",
+    "name": "NCS Employment Fair / NCS Rojgar Mela 2026 (district-wise fairs across India)",
+    "date": "Recurring — check portal",
+    "region": "All India — district employment offices in 28 states and 8 Union Territories (e.g. UP: Lucknow, Kanpur, Varanasi, Pilibhit, Noida, Ghaziabad, Meerut, Agra; Maharashtra: Mumbai, Pune, Aurangabad, Buldana, Amravati, Latur, Palghar; Chhattisgarh: Raipur, Durg, Rajnandgaon, Dhamtari; Punjab: Jalandhar, Rupnagar, Hoshiarpur, Ludhiana; Bihar: Patna, Nawada)",
+    "org": "Ministry of Labour and Employment, Government of India — National Career Service (NCS)",
+    "fmt": "Hybrid (online registration on NCS; offline district fairs)",
+    "fee": "Free — ₹0 registration and ₹0 participation fee for all categories",
+    "regClose": "2026-12-31",
+    "url": "https://www.ncs.gov.in",
+    "lastVerified": "2026-08-27",
+    "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration"
+  },
+  {
     "id": "auto-32",
     "name": "NIELIT Ropar Job Fair 2026",
     "date": "Recurring — check portal",
@@ -1127,15 +1140,15 @@
   },
   {
     "id": "auto-83",
-    "name": "Niyukthi Job Fest 2026 (Kerala district job fairs)",
+    "name": "Niyukthi Job Fest 2026 (Kerala job fair — employer registration open)",
     "date": "Recurring — check portal",
-    "region": "Kerala – held regularly in different districts (Thiruvananthapuram, Kollam, Alappuzha, Pathanamthitta among those listed)",
-    "org": "Department of Employment, Government of Kerala",
-    "fmt": "The research did not find the event format specified; registration online at privatejobs.employment.kerala.gov.in",
+    "region": "Kerala (statewide; district-level fairs)",
+    "org": "Kerala state employment portal privatejobs.employment.kerala.gov.in (organizer not explicitly named in source)",
+    "fmt": "Hybrid (employer/vacancy registration online on privatejobs.employment.kerala.gov.in)",
     "fee": "",
     "regClose": "",
     "url": "https://privatejobs.employment.kerala.gov.in",
-    "source": "https://sarkariyojana.com/niyukthi-job-fest?noamp=mobile",
+    "source": "https://sarkariyojana.com/niyukthi-job-fest",
     "lastVerified": "2026-12-03"
   },
   {
@@ -1308,17 +1321,30 @@
     "lastVerified": "2026-12-01"
   },
   {
-    "id": "e5",
-    "name": "NCS Job Fair 2026 at NICS, Noida (recurring weekly)",
-    "date": "Recurring — check portal (every Friday, 10:00 AM – 3:00 PM)",
-    "region": "Noida, Uttar Pradesh (North India)",
-    "org": "National Career Service (NCS), Government of India — NICS Noida",
+    "id": "auto-112",
+    "name": "Bihar Rojgar Mela / Niyojan Mela / Job Fair 2026 (district-wise)",
+    "date": "Recurring — check portal (monthly/quarterly depending on district)",
+    "region": "Bihar — district-wise at Niyojan Karyalaya / District HQ (East India)",
+    "org": "Bihar Labour Resource Department",
+    "fmt": "Physical (offline district fairs; NCS registration mandatory)",
+    "fee": "Free",
+    "regClose": "",
+    "url": "https://labour.bih.nic.in (candidate registration also mandatory on https://www.ncs.gov.in)",
+    "source": "https://www.skillupbihar.in/guides/bihar-rojgar-mela-job-fair-2026",
+    "lastVerified": "2026-12-12"
+  },
+  {
+    "id": "auto-111",
+    "name": "Jammu & Kashmir Department of Employment quarterly district job fairs",
+    "date": "Recurring — check portal (quarterly in every district)",
+    "region": "All districts of Jammu & Kashmir (North India)",
+    "org": "Department of Employment, Jammu & Kashmir through District Employment & Counseling Centres",
     "fmt": "Physical",
-    "fee": "Free (NCS states its services are \"All free, always\")",
-    "regClose": "2026-12-31",
-    "url": "https://www.ncs.gov.in",
-    "lastVerified": "2026-08-27",
-    "source": "https://www.facebook.com/NationalCareerService/posts/join-the-ncs-job-fair-2026-at-nics-noida-to-explore-job-openings-and-connect-wit/1814407914024568"
+    "fee": "",
+    "regClose": "",
+    "url": "https://www.jakemp.nic.in",
+    "source": "https://boldnewsonline.com/director-inaugurates-job-fair-at-employment-complex-jammu",
+    "lastVerified": "2026-12-12"
   },
   {
     "id": "e10",
