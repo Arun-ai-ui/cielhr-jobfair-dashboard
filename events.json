@@ -584,10 +584,10 @@
     "id": "auto-77",
     "name": "NextGen Career Connect Employment Fair 2027",
     "date": "2027-01-17",
-    "region": "Janakpuri, New Delhi (North India)",
-    "org": "MeetGrow",
-    "fmt": "Physical",
-    "fee": "Registration is free",
+    "region": "Janakpuri, New Delhi (Hyatt Centric Janakpuri New Delhi)",
+    "org": "Organizer not specified in source (event listed on MeetGrow)",
+    "fmt": "Physical (10:00 AM – 5:00 PM IST)",
+    "fee": "Registration free",
     "regClose": "",
     "url": "https://www.meetgrow.in/events/nextgen-career-connect-employment-fair-2027",
     "source": "https://www.meetgrow.in/events/nextgen-career-connect-employment-fair-2027",
@@ -646,6 +646,19 @@
     "lastVerified": "2026-12-05"
   },
   {
+    "id": "auto-82",
+    "name": "Bharat Jobs Fair 2027",
+    "date": "2027-02-15",
+    "region": "Noida, Uttar Pradesh, India (dates per Airmeet 2027 calendar; the event's own site describes the venue as Meerut/NCR — sources conflict)",
+    "org": "Bharat Jobs Fair (organizer not named in saved sources)",
+    "fmt": "Physical + hybrid",
+    "fee": "",
+    "regClose": "",
+    "url": "https://bharatjobsfair.com/home",
+    "source": "https://www.airmeet.com/hub/blog/major-global-job-fairs-in-2026 ; https://bharatjobsfair.com/home",
+    "lastVerified": "2026-12-03"
+  },
+  {
     "id": "auto-66",
     "name": "Bharat Jobs Fair 2027",
     "date": "2027-02-15 to 2027-02-17",
@@ -673,10 +686,10 @@
   },
   {
     "id": "auto-92",
-    "name": "DGR Job Fair (tentative) — Shillong",
+    "name": "DGR Job Fair — Shillong (tentative schedule)",
     "date": "2027-03-26",
-    "region": "Shillong, Meghalaya (Northeast India)",
-    "org": "Directorate General Resettlement (DGR), Ministry of Defence — Job Fair Schedule 2026-2027",
+    "region": "Shillong",
+    "org": "Directorate General Resettlement (DGR)",
     "fmt": "Physical",
     "fee": "",
     "regClose": "",
@@ -789,6 +802,19 @@
     "lastVerified": "2026-12-07"
   },
   {
+    "id": "auto-114",
+    "name": "IndiaHire multi-city job fair series (230+ employers, 6 states, 16 cities)",
+    "date": "Not published in source — check portal",
+    "region": "Delhi, Andhra Pradesh, Mumbai, Karnataka, Tamil Nadu, Kerala (16 cities listed by organizer)",
+    "org": "India Hire",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://www.facebook.com/61595306662415/posts/-indias-biggest-job-fair-is-coming-to-your-citylooking-for-your-next-career-oppo/122093850447510222",
+    "source": "https://www.facebook.com/61595306662415/posts/-indias-biggest-job-fair-is-coming-to-your-citylooking-for-your-next-career-oppo/122093850447510222",
+    "lastVerified": "2026-12-13"
+  },
+  {
     "id": "auto-61",
     "name": "DGR Job Fair — Dibrugarh (ex-servicemen and employer participation)",
     "date": "Not published — check source",
@@ -838,19 +864,6 @@
     "url": "https://bharatjobsfair.com/employers",
     "source": "https://bharatjobsfair.com/employers",
     "lastVerified": "2026-12-06"
-  },
-  {
-    "id": "auto-82",
-    "name": "Bharat Jobs Fair 2027 – Meerut/NCR (physical + hybrid; exact date not published)",
-    "date": "Recurring — check portal",
-    "region": "Meerut / NCR, Uttar Pradesh",
-    "org": "Bharat Jobs Fair (organiser details not specified in the source)",
-    "fmt": "Hybrid",
-    "fee": "",
-    "regClose": "",
-    "url": "https://bharatjobsfair.com/home",
-    "source": "https://bharatjobsfair.com/home",
-    "lastVerified": "2026-12-03"
   },
   {
     "id": "auto-31",
@@ -1111,6 +1124,19 @@
     "url": "https://www.ncs.gov.in",
     "lastVerified": "2026-08-27",
     "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration"
+  },
+  {
+    "id": "auto-113",
+    "name": "NCS Job Fair 2026 at NICS, Noida (weekly series, every Friday)",
+    "date": "Recurring — check portal",
+    "region": "Noida, Uttar Pradesh (A-49, Block A, Industrial Area, Sector 62, Noida)",
+    "org": "National Career Service (NCS) — NICS, Noida",
+    "fmt": "Physical (every Friday, 10:00 AM – 3:00 PM)",
+    "fee": "",
+    "regClose": "",
+    "url": "https://x.com/NCSIndia/status/2128351018060779878",
+    "source": "https://x.com/NCSIndia/status/2128351018060779878",
+    "lastVerified": "2026-12-13"
   },
   {
     "id": "auto-32",
