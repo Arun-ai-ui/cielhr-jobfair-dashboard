@@ -257,19 +257,6 @@
     "lastVerified": "2026-08-27"
   },
   {
-    "id": "auto-58",
-    "name": "DGR Job Fair 2026-27 — Prayagraj",
-    "date": "2026-11-27",
-    "region": "Prayagraj, Uttar Pradesh",
-    "org": "Directorate General Resettlement (DGR), Department of Ex-Servicemen Welfare, Ministry of Defence",
-    "fmt": "Physical",
-    "fee": "",
-    "regClose": "",
-    "url": "https://dgrindia.gov.in/Content1/job-fair",
-    "source": "https://dgrindia.gov.in/Content1/job-fair",
-    "lastVerified": "2026-11-10"
-  },
-  {
     "id": "auto-65",
     "name": "Campus to Corporate: Global Virtual Placement Drive — Where Ambition Meets Opportunity",
     "date": "2026-12-04",
@@ -386,6 +373,19 @@
     "lastVerified": "2026-12-11"
   },
   {
+    "id": "auto-81",
+    "name": "DGR Job Fair — Jalandhar (Ex-Servicemen)",
+    "date": "2026-12-17",
+    "region": "Military Station, Jalandhar, Punjab",
+    "org": "Directorate General Resettlement (DGR), Department of Ex-Servicemen Welfare",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://esmhire.com",
+    "source": "https://www.instagram.com/p/Dge6yj7kTR1",
+    "lastVerified": "2026-12-03"
+  },
+  {
     "id": "auto-59",
     "name": "HackerX - Chennai (tech hiring event for employers and engineers)",
     "date": "2026-12-17",
@@ -477,6 +477,32 @@
     "lastVerified": "2026-11-11"
   },
   {
+    "id": "auto-58",
+    "name": "DGR Job Fair — Ranchi (Ex-Servicemen)",
+    "date": "2026-12-19",
+    "region": "Ranchi, Jharkhand (DGR lists Kerketta Auditorium, Dipatoli Cantt; a LinkedIn report says Kerketta Stadium, Dipatoli Cantonment)",
+    "org": "Directorate General Resettlement (DGR), Department of Ex-Servicemen Welfare",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://dgrindia.gov.in/Content1/job-fair",
+    "source": "https://dgrindia.gov.in/Home",
+    "lastVerified": "2026-11-10"
+  },
+  {
+    "id": "auto-116",
+    "name": "Mega Job Fair — Erode (300+ private employers, 10,000+ vacancies reported)",
+    "date": "2026-12-19",
+    "region": "Erode, Tamil Nadu",
+    "org": "The research did not specify the organiser in the source excerpt (district-level mega job fair)",
+    "fmt": "Physical",
+    "fee": "Free for both job seekers and employers",
+    "regClose": "",
+    "url": "https://www.thehindu.com/news/cities/Coimbatore/mega-job-fair-to-be-held-in-erode-on-december-19/article71795223.ece",
+    "source": "https://www.thehindu.com/news/cities/Coimbatore/mega-job-fair-to-be-held-in-erode-on-december-19/article71795223.ece",
+    "lastVerified": "2026-12-14"
+  },
+  {
     "id": "auto-97",
     "name": "Tamil Nadu Mega Private Job Fair — Namakkal (District Employment and Career Guidance Centre)",
     "date": "2026-12-19",
@@ -527,6 +553,19 @@
     "url": "https://abilitiesindiaexpo.com/programs/employer",
     "source": "https://abilitiesindiaexpo.com/programs/employer",
     "lastVerified": "2026-12-01"
+  },
+  {
+    "id": "auto-115",
+    "name": "Atal Rojgar Mela — Bikaner (approx. 400 posts reported)",
+    "date": "2026-12-22",
+    "region": "M.M. Ground, Bikaner, Rajasthan",
+    "org": "Divisional/District Employment Office, Bikaner (Rajasthan Employment Department)",
+    "fmt": "Physical",
+    "fee": "Free entry for candidates (reported)",
+    "regClose": "",
+    "url": "https://employment.rajasthan.gov.in",
+    "source": "https://jobsrajasthan.com/rajasthan-rojgar-mela-december-2026",
+    "lastVerified": "2026-12-14"
   },
   {
     "id": "auto-67",
@@ -584,13 +623,13 @@
     "id": "auto-77",
     "name": "NextGen Career Connect Employment Fair 2027",
     "date": "2027-01-17",
-    "region": "Janakpuri, New Delhi (Hyatt Centric Janakpuri New Delhi)",
-    "org": "Organizer not specified in source (event listed on MeetGrow)",
-    "fmt": "Physical (10:00 AM – 5:00 PM IST)",
-    "fee": "Registration free",
+    "region": "Hyatt Centric Janakpuri, New Delhi",
+    "org": "The research did not name the organiser; event is listed on MeetGrow",
+    "fmt": "Physical",
+    "fee": "Free (registration is free)",
     "regClose": "",
-    "url": "https://www.meetgrow.in/events/nextgen-career-connect-employment-fair-2027",
-    "source": "https://www.meetgrow.in/events/nextgen-career-connect-employment-fair-2027",
+    "url": "https://meetgrow.in/events/nextgen-career-connect-employment-fair-2027",
+    "source": "https://meetgrow.in/events/nextgen-career-connect-employment-fair-2027",
     "lastVerified": "2026-12-01"
   },
   {
@@ -605,6 +644,19 @@
     "url": "https://www.facebook.com/manish.malhotra.372/posts/nextgen-career-connect-employment-fair-date-17-january-2027-sunday-time-1000-am-/29011358181821826",
     "source": "https://www.facebook.com/manish.malhotra.372/posts/nextgen-career-connect-employment-fair-date-17-january-2027-sunday-time-1000-am-/29011358181821826",
     "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "auto-119",
+    "name": "IndiaHire multi-city job fair (230+ employers, 16 districts across 6 states)",
+    "date": "2027-01-19",
+    "region": "Multi-state, India — 16 districts across 6 states (exact venues and district dates being finalised; multi-day 19–20 January 2027)",
+    "org": "IndiaHire (private multi-city hiring drive)",
+    "fmt": "Physical (token-based entry; walk-ins not accepted)",
+    "fee": "Small refundable fee — amount not specified; refunded after the candidate attends the interview slot",
+    "regClose": "",
+    "url": "https://hosterr.in",
+    "source": "https://hosterr.in",
+    "lastVerified": "2026-12-14"
   },
   {
     "id": "auto-89",
@@ -763,19 +815,6 @@
     "lastVerified": "2026-11-12"
   },
   {
-    "id": "auto-81",
-    "name": "DGR Job Fair — Ranchi (December 2026)",
-    "date": "December 2026 — exact date not published; check portal",
-    "region": "Ranchi",
-    "org": "Directorate General of Resettlement (DGR) — registration via ESM Hire",
-    "fmt": "Not specified in source",
-    "fee": "",
-    "regClose": "",
-    "url": "https://esmhire.com",
-    "source": "https://www.facebook.com/dgrindia/posts/dgr-job-fairs-december-2026-new-cities-new-opportunities-a-promising-month-ahead/1215684351240702",
-    "lastVerified": "2026-12-03"
-  },
-  {
     "id": "auto-102",
     "name": "MP Mega Job Fair (employment, self-employment and apprenticeship opportunities)",
     "date": "January 2027 (exact date not published in source)",
@@ -864,6 +903,19 @@
     "url": "https://bharatjobsfair.com/employers",
     "source": "https://bharatjobsfair.com/employers",
     "lastVerified": "2026-12-06"
+  },
+  {
+    "id": "auto-118",
+    "name": "CG Rojgar Mela 2026 — Chhattisgarh placement camps (5 districts)",
+    "date": "Recurring — check portal",
+    "region": "Balrampur, Bastar, Rajnandgaon, Raipur and Balodabazar, Chhattisgarh",
+    "org": "Employment Department, Government of Chhattisgarh",
+    "fmt": "Physical",
+    "fee": "Free (process stated to be entirely free of cost)",
+    "regClose": "",
+    "url": "https://cgssbjob.in/cg-rojgar-mela-2026",
+    "source": "https://cgssbjob.in/cg-rojgar-mela-2026",
+    "lastVerified": "2026-12-14"
   },
   {
     "id": "auto-31",
@@ -957,6 +1009,19 @@
     "lastVerified": "2026-08-27"
   },
   {
+    "id": "auto-49",
+    "name": "International Job Fair Bengaluru — KVTSDC (global employers hiring from Karnataka)",
+    "date": "Recurring — check portal",
+    "region": "Bengaluru, Karnataka",
+    "org": "Karnataka Vocational Training and Skill Development Corporation (KVTSDC), Government of Karnataka (Skill Development, Entrepreneurship and Livelihood Department)",
+    "fmt": "The research did not specify the format in the source",
+    "fee": "Free (no registration or placement fee for participation, counselling and employer interaction)",
+    "regClose": "Registrations will reopen soon; date not published",
+    "url": "https://bengaluruinternationaljobfair.com",
+    "source": "https://bengaluruinternationaljobfair.com",
+    "lastVerified": "2026-10-08"
+  },
+  {
     "id": "auto-100",
     "name": "JobUtsav Yatra – multi-city editions (Mumbai, Bengaluru, Hyderabad, Chennai, Pune, Kolkata, Ahmedabad)",
     "date": "Recurring — check portal",
@@ -1007,6 +1072,19 @@
     "url": "https://rojgar.mahaswayam.gov.in",
     "source": "https://mahabharti.in/rojgar-melave",
     "lastVerified": "2026-11-11"
+  },
+  {
+    "id": "auto-117",
+    "name": "Maharashtra state job fairs — 1,000 job fairs across districts and talukas until March 2027",
+    "date": "Recurring — check portal",
+    "region": "Maharashtra (all districts and talukas)",
+    "org": "Maharashtra state employment department (as reported; department name not further specified)",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://www.hindustantimes.com/cities/mumbai-news/amid-unemployment-concerns-maha-to-hold-1-000-job-fairs-till-march-2027-to-pacify-gen-zs-101786043319212.html",
+    "source": "https://www.hindustantimes.com/cities/mumbai-news/amid-unemployment-concerns-maha-to-hold-1-000-job-fairs-till-march-2027-to-pacify-gen-zs-101786043319212.html",
+    "lastVerified": "2026-12-14"
   },
   {
     "id": "auto-23",
@@ -1114,13 +1192,13 @@
   },
   {
     "id": "e5",
-    "name": "NCS Employment Fair / NCS Rojgar Mela 2026 (district-wise fairs across India)",
+    "name": "NCS Employment Fair 2026 — National Career Service district job fairs / Rojgar Melas (employer participation via NCS portal)",
     "date": "Recurring — check portal",
-    "region": "All India — district employment offices in 28 states and 8 Union Territories (e.g. UP: Lucknow, Kanpur, Varanasi, Pilibhit, Noida, Ghaziabad, Meerut, Agra; Maharashtra: Mumbai, Pune, Aurangabad, Buldana, Amravati, Latur, Palghar; Chhattisgarh: Raipur, Durg, Rajnandgaon, Dhamtari; Punjab: Jalandhar, Rupnagar, Hoshiarpur, Ludhiana; Bihar: Patna, Nawada)",
-    "org": "Ministry of Labour and Employment, Government of India — National Career Service (NCS)",
-    "fmt": "Hybrid (online registration on NCS; offline district fairs)",
-    "fee": "Free — ₹0 registration and ₹0 participation fee for all categories",
-    "regClose": "2026-12-31",
+    "region": "All India (28 states and 8 Union Territories; district employment offices publish dates at least 7 days before each fair)",
+    "org": "Ministry of Labour and Employment, Government of India (National Career Service)",
+    "fmt": "Hybrid (online registration with online or offline job fairs)",
+    "fee": "Free (₹0 fee for participating in any online or offline job fair)",
+    "regClose": "Varies per individual job fair (portal registration window 01 Jan 2026 – 31 Dec 2026)",
     "url": "https://www.ncs.gov.in",
     "lastVerified": "2026-08-27",
     "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration"
@@ -1166,15 +1244,15 @@
   },
   {
     "id": "auto-83",
-    "name": "Niyukthi Job Fest 2026 (Kerala job fair — employer registration open)",
+    "name": "Niyukthi Job Fest 2026 — Kerala district job fairs (employer registration open)",
     "date": "Recurring — check portal",
-    "region": "Kerala (statewide; district-level fairs)",
-    "org": "Kerala state employment portal privatejobs.employment.kerala.gov.in (organizer not explicitly named in source)",
-    "fmt": "Hybrid (employer/vacancy registration online on privatejobs.employment.kerala.gov.in)",
-    "fee": "",
+    "region": "Kerala (held regularly across districts, incl. Thiruvananthapuram, Kollam, Alappuzha, Pathanamthitta)",
+    "org": "Department of Employment, Government of Kerala",
+    "fmt": "Physical",
+    "fee": "Free (registration only via the government portal; no fee stated)",
     "regClose": "",
     "url": "https://privatejobs.employment.kerala.gov.in",
-    "source": "https://sarkariyojana.com/niyukthi-job-fest",
+    "source": "https://sarkariyojana.com/niyukthi-job-fest?noamp=mobile",
     "lastVerified": "2026-12-03"
   },
   {
@@ -1445,19 +1523,6 @@
     "url": "https://www.gojobsync.com/employer/mega-job-fair/register",
     "source": "https://www.gojobsync.com/employer/mega-job-fair/register",
     "lastVerified": "2026-12-07"
-  },
-  {
-    "id": "auto-49",
-    "name": "International Job Fair – Bengaluru (Government of Karnataka initiative)",
-    "date": "To be announced shortly (no date published)",
-    "region": "Bengaluru, Karnataka (South India)",
-    "org": "Karnataka Vocational Training and Skill Development Corporation (KVTSDC), Government of Karnataka, under the Skill Development, Entrepreneurship and Livelihood Department",
-    "fmt": "Physical (venue to be announced); foreign employers from GCC and European countries",
-    "fee": "Free (no registration or placement fee for participation, counselling and employer interaction)",
-    "regClose": "Registrations will reopen soon; date not published",
-    "url": "https://bengaluruinternationaljobfair.com",
-    "source": "https://bengaluruinternationaljobfair.com",
-    "lastVerified": "2026-10-08"
   },
   {
     "id": "auto-71",
