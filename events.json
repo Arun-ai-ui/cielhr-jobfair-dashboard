@@ -180,19 +180,6 @@
     "lastVerified": "2026-10-01"
   },
   {
-    "id": "auto-20",
-    "name": "Rojgar Mela – Aurangabad",
-    "date": "2026-10-12",
-    "region": "Aurangabad, Bihar",
-    "org": "District Employment and Training (DET) Bihar",
-    "fmt": "physical",
-    "fee": "",
-    "regClose": "",
-    "url": "https://detjob.bihar.gov.in",
-    "source": "https://detjob.bihar.gov.in",
-    "lastVerified": "2026-08-30"
-  },
-  {
     "id": "auto-15",
     "name": "HackerX Tech Job Fair – Hyderabad",
     "date": "2026-10-15",
@@ -373,6 +360,19 @@
     "lastVerified": "2026-12-11"
   },
   {
+    "id": "auto-120",
+    "name": "DGR Job Fair — Jalandhar (2026–27 Edition)",
+    "date": "2026-12-17",
+    "region": "Jalandhar, Punjab (North India)",
+    "org": "Directorate General Resettlement (DGR), Department of Ex-Servicemen Welfare, Ministry of Defence, Government of India",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://www.instagram.com/p/Dge6yj7kTR1",
+    "source": "https://www.instagram.com/p/Dge6yj7kTR1",
+    "lastVerified": "2026-12-15"
+  },
+  {
     "id": "auto-81",
     "name": "DGR Job Fair — Jalandhar (Ex-Servicemen)",
     "date": "2026-12-17",
@@ -477,6 +477,19 @@
     "lastVerified": "2026-11-11"
   },
   {
+    "id": "auto-121",
+    "name": "DGR Job Fair — Ranchi (2026–27 Edition)",
+    "date": "2026-12-19",
+    "region": "Ranchi, Jharkhand (East India)",
+    "org": "Directorate General Resettlement (DGR), Department of Ex-Servicemen Welfare, Ministry of Defence, Government of India",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://www.facebook.com/dgrindia",
+    "source": "https://www.facebook.com/dgrindia",
+    "lastVerified": "2026-12-15"
+  },
+  {
     "id": "auto-58",
     "name": "DGR Job Fair — Ranchi (Ex-Servicemen)",
     "date": "2026-12-19",
@@ -504,13 +517,13 @@
   },
   {
     "id": "auto-97",
-    "name": "Tamil Nadu Mega Private Job Fair — Namakkal (District Employment and Career Guidance Centre)",
+    "name": "Namakkal Mega Job Fair (Private Sector Job Fair)",
     "date": "2026-12-19",
     "region": "Namakkal, Tamil Nadu (South India)",
-    "org": "Department of Employment and Training, Government of Tamil Nadu with District Administration and District Employment and Career Guidance Centre",
+    "org": "Department of Employment and Training, Government of Tamil Nadu with District Employment and Career Guidance Centre; fair led by the Namakkal District Collector",
     "fmt": "Physical",
-    "fee": "Free (no entry fee)",
-    "regClose": "",
+    "fee": "Free (candidate entry); employer participation fee not specified",
+    "regClose": "2026-12-11 (last date stated for companies to apply on the portal)",
     "url": "https://tnprivatejobs.tn.gov.in",
     "source": "https://rojgarpath.com/tamil-nadu-job-fair-nov-dec-2026",
     "lastVerified": "2026-12-07"
@@ -579,6 +592,19 @@
     "url": "https://www.facebook.com/mewaruniversity/posts/-mega-job-fair-2026-grand-announcement-mewar-university-is-proud-to-announce-its/1541039644697376",
     "source": "https://www.facebook.com/mewaruniversity/posts/-mega-job-fair-2026-grand-announcement-mewar-university-is-proud-to-announce-its/1541039644697376",
     "lastVerified": "2026-11-12"
+  },
+  {
+    "id": "auto-122",
+    "name": "Pandit Dindayal Upadhyay Rojgar Mahakumbh (4–9 January 2027)",
+    "date": "2027-01-04",
+    "region": "Maharashtra (West India)",
+    "org": "Not verified in the source",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://forms.gle/k3dPYQB4LENE5eCp8",
+    "source": "https://www.instagram.com/p/Dds8o6rjWYf",
+    "lastVerified": "2026-12-15"
   },
   {
     "id": "auto-109",
@@ -905,6 +931,19 @@
     "lastVerified": "2026-12-06"
   },
   {
+    "id": "auto-20",
+    "name": "Bihar Rojgar Mela / Niyojan Mela / Job Fair — district-wise",
+    "date": "Recurring — check portal",
+    "region": "Bihar, district-wise (East India)",
+    "org": "Bihar Labour Resource Department (district Niyojan Karyalaya / District HQ)",
+    "fmt": "Physical",
+    "fee": "Free",
+    "regClose": "",
+    "url": "https://detjob.bihar.gov.in",
+    "source": "https://www.skillupbihar.in/guides/bihar-rojgar-mela-job-fair-2026",
+    "lastVerified": "2026-08-30"
+  },
+  {
     "id": "auto-118",
     "name": "CG Rojgar Mela 2026 — Chhattisgarh placement camps (5 districts)",
     "date": "Recurring — check portal",
@@ -1192,16 +1231,16 @@
   },
   {
     "id": "e5",
-    "name": "NCS Employment Fair 2026 — National Career Service district job fairs / Rojgar Melas (employer participation via NCS portal)",
+    "name": "NCS Job Fair 2026 at NICS, Noida (every Friday)",
     "date": "Recurring — check portal",
-    "region": "All India (28 states and 8 Union Territories; district employment offices publish dates at least 7 days before each fair)",
-    "org": "Ministry of Labour and Employment, Government of India (National Career Service)",
-    "fmt": "Hybrid (online registration with online or offline job fairs)",
+    "region": "Noida, Uttar Pradesh (North India)",
+    "org": "National Career Service (NCS), Ministry of Labour and Employment — NICS Noida",
+    "fmt": "Physical",
     "fee": "Free (₹0 fee for participating in any online or offline job fair)",
     "regClose": "Varies per individual job fair (portal registration window 01 Jan 2026 – 31 Dec 2026)",
     "url": "https://www.ncs.gov.in",
     "lastVerified": "2026-08-27",
-    "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration"
+    "source": "https://x.com/NCSIndia/status/2128351018060779878"
   },
   {
     "id": "auto-113",
@@ -1215,6 +1254,19 @@
     "url": "https://x.com/NCSIndia/status/2128351018060779878",
     "source": "https://x.com/NCSIndia/status/2128351018060779878",
     "lastVerified": "2026-12-13"
+  },
+  {
+    "id": "auto-124",
+    "name": "NCS Job Fairs and Events (national job-fair calendar for employer registration)",
+    "date": "Recurring — check portal",
+    "region": "All India (state/district filters)",
+    "org": "National Career Service (NCS), Ministry of Labour and Employment, Government of India",
+    "fmt": "Hybrid (listings include venue-based and online events)",
+    "fee": "",
+    "regClose": "",
+    "url": "https://www.ncs.gov.in/job-fair-list",
+    "source": "https://newsthreads247.com/ncs-job-fairs-registration-preparation-guide",
+    "lastVerified": "2026-12-15"
   },
   {
     "id": "auto-32",
@@ -1322,15 +1374,15 @@
   },
   {
     "id": "auto-91",
-    "name": "Rozgaar Bharti Melo – district-level employment fairs with direct interviews and on-spot selection (schedule published weekly in Gujarat Rozgaar Samachar)",
+    "name": "Rozgaar Bharti Melo — district-level employment fairs (schedule published weekly in Gujarat Rozgaar Samachar)",
     "date": "Recurring — check portal",
-    "region": "Districts of Gujarat",
+    "region": "Gujarat, district-wise (West India)",
     "org": "Employment and Training Department (DET), Government of Gujarat",
     "fmt": "Physical",
-    "fee": "Free",
+    "fee": "Free of cost for candidates and employers (as stated on the state portal); employer fee not separately specified",
     "regClose": null,
     "url": "https://employment.gujarat.gov.in",
-    "source": "https://portal.digitalgujaratscholarships.com/gujarat-rozgaar-portal",
+    "source": "https://det.gujarat.gov.in/SchemesDetailsPage?id=wiB0mG2hjcblY52frAvd0g%E2%99%AC%E2%99%AC",
     "lastVerified": "2026-12-06"
   },
   {
@@ -1345,6 +1397,32 @@
     "url": "http://www.tssdc.in/job-fair.php",
     "source": "http://www.tssdc.in/job-fair.php",
     "lastVerified": "2026-12-10"
+  },
+  {
+    "id": "auto-125",
+    "name": "Tripura Skill Development Department — Job Fair (state portal listing)",
+    "date": "Recurring — check portal",
+    "region": "Tripura (Northeast India)",
+    "org": "Directorate of Skill Development, Department of Industries & Commerce, Government of Tripura",
+    "fmt": "Not specified in the source",
+    "fee": "",
+    "regClose": "",
+    "url": "https://skill.tripura.gov.in",
+    "source": "https://skill.tripura.gov.in",
+    "lastVerified": "2026-12-15"
+  },
+  {
+    "id": "auto-123",
+    "name": "UP Rojgar Mela 2026 — district-wise job fairs",
+    "date": "Recurring — check portal",
+    "region": "Uttar Pradesh, district-wise (North India)",
+    "org": "UP Employment Office (Sewayojan Vibhag), Government of Uttar Pradesh",
+    "fmt": "Physical",
+    "fee": "Free (registration free for candidates); employer fee not specified",
+    "regClose": "",
+    "url": "https://jobshouter.com/up-rojgar-mela-2026",
+    "source": "https://jobshouter.com/up-rojgar-mela-2026",
+    "lastVerified": "2026-12-15"
   },
   {
     "id": "auto-95",
