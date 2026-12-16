@@ -360,6 +360,19 @@
     "lastVerified": "2026-12-11"
   },
   {
+    "id": "e5",
+    "name": "Rojgar Mela — ITI Bayad, Aravalli district",
+    "date": "2026-12-16",
+    "region": "Bayad, Aravalli district, Gujarat (West India)",
+    "org": "Announced via Industrial Employment Services; registration through NCS and Gujarat Employment Department portals",
+    "fmt": "Physical (venue: ITI, Bayad, Ta. Bayad, Dist. Aravalli)",
+    "fee": "Free (₹0 fee for participating in any online or offline job fair)",
+    "regClose": "As per individual job fair event (portal registration open 01 Jan 2026 – 31 Dec 2026)",
+    "url": "https://www.ncs.gov.in",
+    "lastVerified": "2026-08-27",
+    "source": "https://www.facebook.com/INDUSTRIALEMPLOYMENTSERVICES/posts/rojgar-meladate-16122026venue-iti-bayad-ta-bayad-dist-aravallilike-share-and-fol/1167417319613686"
+  },
+  {
     "id": "auto-120",
     "name": "DGR Job Fair — Jalandhar (2026–27 Edition)",
     "date": "2026-12-17",
@@ -1230,19 +1243,6 @@
     "lastVerified": "2026-10-05"
   },
   {
-    "id": "e5",
-    "name": "NCS Job Fair 2026 at NICS, Noida (every Friday)",
-    "date": "Recurring — check portal",
-    "region": "Noida, Uttar Pradesh (North India)",
-    "org": "National Career Service (NCS), Ministry of Labour and Employment — NICS Noida",
-    "fmt": "Physical",
-    "fee": "Free (₹0 fee for participating in any online or offline job fair)",
-    "regClose": "Varies per individual job fair (portal registration window 01 Jan 2026 – 31 Dec 2026)",
-    "url": "https://www.ncs.gov.in",
-    "lastVerified": "2026-08-27",
-    "source": "https://x.com/NCSIndia/status/2128351018060779878"
-  },
-  {
     "id": "auto-113",
     "name": "NCS Job Fair 2026 at NICS, Noida (weekly series, every Friday)",
     "date": "Recurring — check portal",
@@ -1334,6 +1334,19 @@
     "lastVerified": "2026-09-10"
   },
   {
+    "id": "auto-126",
+    "name": "Pandit Dindayal Upadhyay Rojgar Melawa (Employment Fair)",
+    "date": "Recurring — check portal",
+    "region": "Bhandara district, Maharashtra (West India)",
+    "org": "Department of Skills, Employment, Entrepreneurship and Innovation, District Bhandara, Government of Maharashtra",
+    "fmt": "Physical",
+    "fee": "",
+    "regClose": "",
+    "url": "https://bhandara.gov.in/department-of-skills-employment-entrepreneurship-and-innovation",
+    "source": "https://bhandara.gov.in/department-of-skills-employment-entrepreneurship-and-innovation",
+    "lastVerified": "2026-12-16"
+  },
+  {
     "id": "auto-51",
     "name": "Prime Career Fair – Visakhapatnam (Edition 2)",
     "date": "Recurring — check portal",
@@ -1412,6 +1425,19 @@
     "lastVerified": "2026-12-15"
   },
   {
+    "id": "auto-95",
+    "name": "UP Rojgar Mela 2026 (district-wise job fairs)",
+    "date": "Recurring — check portal",
+    "region": "Uttar Pradesh (multiple districts)",
+    "org": "Uttar Pradesh Employment Office (Sewayojan Vibhag), via the official Rojgar Sangam portal",
+    "fmt": "Physical (venue in each respective district)",
+    "fee": "Free for candidates; employer fee not stated",
+    "regClose": "",
+    "url": "https://sewayojan.up.nic.in",
+    "source": "https://jobshouter.com/up-rojgar-mela-2026",
+    "lastVerified": "2026-12-07"
+  },
+  {
     "id": "auto-123",
     "name": "UP Rojgar Mela 2026 — district-wise job fairs",
     "date": "Recurring — check portal",
@@ -1423,19 +1449,6 @@
     "url": "https://jobshouter.com/up-rojgar-mela-2026",
     "source": "https://jobshouter.com/up-rojgar-mela-2026",
     "lastVerified": "2026-12-15"
-  },
-  {
-    "id": "auto-95",
-    "name": "UP Rojgar Mela – Monthly Mega Rojgar Mela at all 18 divisional headquarters",
-    "date": "Recurring — check portal",
-    "region": "18 divisional headquarters (Lucknow, Agra, Kanpur, Varanasi, Prayagraj, Meerut, Bareilly, Gorakhpur, Aligarh, Moradabad, Azamgarh, Jhansi, Chitrakoot, Devipatan, Faizabad, Saharanpur, Basti, Mirzapur), Uttar Pradesh",
-    "org": "Uttar Pradesh Employment Office (Sewayojan Vibhag)",
-    "fmt": "Physical",
-    "fee": "Free for candidates; employer fee not stated",
-    "regClose": "",
-    "url": "https://sewayojan.up.nic.in",
-    "source": "https://rojgarsangam.in/up-sewayojan-portal-online-registration",
-    "lastVerified": "2026-12-07"
   },
   {
     "id": "auto-55",
