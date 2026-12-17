@@ -360,19 +360,6 @@
     "lastVerified": "2026-12-11"
   },
   {
-    "id": "e5",
-    "name": "Rojgar Mela — ITI Bayad, Aravalli district",
-    "date": "2026-12-16",
-    "region": "Bayad, Aravalli district, Gujarat (West India)",
-    "org": "Announced via Industrial Employment Services; registration through NCS and Gujarat Employment Department portals",
-    "fmt": "Physical (venue: ITI, Bayad, Ta. Bayad, Dist. Aravalli)",
-    "fee": "Free (₹0 fee for participating in any online or offline job fair)",
-    "regClose": "As per individual job fair event (portal registration open 01 Jan 2026 – 31 Dec 2026)",
-    "url": "https://www.ncs.gov.in",
-    "lastVerified": "2026-08-27",
-    "source": "https://www.facebook.com/INDUSTRIALEMPLOYMENTSERVICES/posts/rojgar-meladate-16122026venue-iti-bayad-ta-bayad-dist-aravallilike-share-and-fol/1167417319613686"
-  },
-  {
     "id": "auto-120",
     "name": "DGR Job Fair — Jalandhar (2026–27 Edition)",
     "date": "2026-12-17",
@@ -436,6 +423,19 @@
     "url": "https://hackerx.org/tech-job-fairs/india/chennai",
     "source": "https://hackerx.org/tech-job-fairs/india/chennai",
     "lastVerified": "2026-08-27"
+  },
+  {
+    "id": "auto-127",
+    "name": "Haryana Job Fair – Hisar (Divisional Employment Exchange)",
+    "date": "2026-12-18",
+    "region": "Hisar, Haryana",
+    "org": "Divisional Employment Exchange, Hisar (Haryana Employment Department)",
+    "fmt": "Physical",
+    "fee": "Not stated in sources",
+    "regClose": "Not stated in sources",
+    "url": "https://hreyahs.gov.in/saksham/newsupdate/newsupdate_69.pdf",
+    "source": "https://hreyahs.gov.in/saksham/newsupdate/newsupdate_69.pdf",
+    "lastVerified": "2026-12-17"
   },
   {
     "id": "auto-13",
@@ -607,6 +607,19 @@
     "lastVerified": "2026-11-12"
   },
   {
+    "id": "auto-128",
+    "name": "Haryana Job Fair – Panipat (ITI Panipat)",
+    "date": "2026-12-28",
+    "region": "Panipat, Haryana",
+    "org": "Haryana Employment Department – job fair at ITI, Panipat",
+    "fmt": "Physical",
+    "fee": "Not stated in sources",
+    "regClose": "Not stated in sources",
+    "url": "https://prepupdate.info/haryana-job-fair-december-2026-district-wise-job-fair-schedule-dates-venue-contact-details",
+    "source": "https://prepupdate.info/haryana-job-fair-december-2026-district-wise-job-fair-schedule-dates-venue-contact-details",
+    "lastVerified": "2026-12-17"
+  },
+  {
     "id": "auto-122",
     "name": "Pandit Dindayal Upadhyay Rojgar Mahakumbh (4–9 January 2027)",
     "date": "2027-01-04",
@@ -662,11 +675,11 @@
     "id": "auto-77",
     "name": "NextGen Career Connect Employment Fair 2027",
     "date": "2027-01-17",
-    "region": "Hyatt Centric Janakpuri, New Delhi",
-    "org": "The research did not name the organiser; event is listed on MeetGrow",
+    "region": "Janakpuri, New Delhi (Delhi)",
+    "org": "MeetGrow",
     "fmt": "Physical",
-    "fee": "Free (registration is free)",
-    "regClose": "",
+    "fee": "Registration is free (per event page)",
+    "regClose": "The research did not find a registration closing date",
     "url": "https://meetgrow.in/events/nextgen-career-connect-employment-fair-2027",
     "source": "https://meetgrow.in/events/nextgen-career-connect-employment-fair-2027",
     "lastVerified": "2026-12-01"
@@ -709,6 +722,19 @@
     "url": "https://www.facebook.com/100091950257569/posts/-ranchi-career-carnival-2027a-grand-multi-college-mega-job-fairconnecting-talent/1098125146595817",
     "source": "https://www.facebook.com/100091950257569/posts/-ranchi-career-carnival-2027a-grand-multi-college-mega-job-fairconnecting-talent/1098125146595817",
     "lastVerified": "2026-12-06"
+  },
+  {
+    "id": "auto-129",
+    "name": "Bihar Rojgar Mela 2026-27 – Munger",
+    "date": "2027-01-29",
+    "region": "Munger, Bihar",
+    "org": "Government of Bihar – district-level Rojgar Mela",
+    "fmt": "Physical",
+    "fee": "Not stated in sources",
+    "regClose": "Not stated in sources",
+    "url": "https://shikshabindu.com/bihar-rojgar-mela-2026-27",
+    "source": "https://shikshabindu.com/bihar-rojgar-mela-2026-27",
+    "lastVerified": "2026-12-17"
   },
   {
     "id": "auto-78",
@@ -787,6 +813,32 @@
     "url": "https://dgrindia.gov.in/Content2/job%20fair/job-fair-all-ranks",
     "source": "https://dgrindia.gov.in/Content2/job%20fair/job-fair-all-ranks",
     "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "auto-130",
+    "name": "Private sector job fair, Madurai (Velammal Engineering College)",
+    "date": "10 January (year not confirmed in source)",
+    "region": "Viraganoor, Madurai, Tamil Nadu",
+    "org": "Madurai district administration, Madurai district employment office and Tamil Nadu State Rural Livelihoods Mission",
+    "fmt": "Physical",
+    "fee": "Free of charge for participants",
+    "regClose": "Candidates register online at www.tnprivatejobs.tn.gov.in (no closing date stated)",
+    "url": "https://www.tnprivatejobs.tn.gov.in",
+    "source": "https://timesofindia.indiatimes.com/city/madurai/10000-positions-up-for-grabs-at-job-fair-in-madurai/articleshow/126380576.cms",
+    "lastVerified": "2026-12-17"
+  },
+  {
+    "id": "auto-131",
+    "name": "'Niyukthi' 3rd annual mega Job Fair",
+    "date": "14 January (year not confirmed in source)",
+    "region": "Kochi, Kerala",
+    "org": "'Niyukthi' annual mega job fair (organizer not fully named in source); expected 75 companies and 10,000 candidates",
+    "fmt": "Physical",
+    "fee": "Not stated in sources",
+    "regClose": "Not stated in sources",
+    "url": "https://www.skillreporter.com/tag/employment-kerala-niyukthi-job-fest",
+    "source": "https://www.skillreporter.com/tag/employment-kerala-niyukthi-job-fest",
+    "lastVerified": "2026-12-17"
   },
   {
     "id": "auto-68",
@@ -918,17 +970,17 @@
     "lastVerified": "2026-08-27"
   },
   {
-    "id": "auto-47",
-    "name": "APSSDC Job Mela - Andhra Pradesh",
+    "id": "auto-132",
+    "name": "Assam Job Fair / Recruitment Drive",
     "date": "Recurring — check portal",
-    "region": "Andhra Pradesh, India",
-    "org": "Andhra Pradesh State Skill Development Corporation (APSSDC)",
-    "fmt": "physical",
-    "fee": "",
-    "regClose": "",
-    "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=APSSDC-Job-Mela&key=134151174134",
-    "source": "https://mybharat.gov.in/vo/pages/event_detail?event_name=APSSDC-Job-Mela&key=134151174134",
-    "lastVerified": "2026-10-08"
+    "region": "Assam (statewide, via Assam Job Portal)",
+    "org": "Government of Assam – Assam Job Portal / Employment Exchange",
+    "fmt": "Physical",
+    "fee": "No registration fees levied from participants",
+    "regClose": "Not stated in sources; candidates must be registered on the Assam Job Portal",
+    "url": "https://job.assam.gov.in/job_fair/job_fair_guidelines",
+    "source": "https://job.assam.gov.in/job_fair/job_fair_guidelines",
+    "lastVerified": "2026-12-17"
   },
   {
     "id": "auto-90",
@@ -1243,6 +1295,19 @@
     "lastVerified": "2026-10-05"
   },
   {
+    "id": "e5",
+    "name": "NCS Employment Fair 2026 – district-level job fairs across states and UTs",
+    "date": "Recurring — check portal",
+    "region": "All India (28 states and 8 union territories)",
+    "org": "Ministry of Labour and Employment, Government of India – National Career Service (NCS)",
+    "fmt": "Hybrid (online registration; offline district job fairs)",
+    "fee": "₹0 – free registration for all categories; no fee for any online or offline job fair",
+    "regClose": "Registration open 01 Jan 2026 to 31 Dec 2026; last date as per individual job fair event",
+    "url": "https://www.ncs.gov.in",
+    "lastVerified": "2026-08-27",
+    "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration"
+  },
+  {
     "id": "auto-113",
     "name": "NCS Job Fair 2026 at NICS, Noida (weekly series, every Friday)",
     "date": "Recurring — check portal",
@@ -1296,15 +1361,15 @@
   },
   {
     "id": "auto-83",
-    "name": "Niyukthi Job Fest 2026 — Kerala district job fairs (employer registration open)",
+    "name": "Niyukthi Job Fest (district job fairs)",
     "date": "Recurring — check portal",
-    "region": "Kerala (held regularly across districts, incl. Thiruvananthapuram, Kollam, Alappuzha, Pathanamthitta)",
+    "region": "Kerala (district employment exchanges, incl. Thiruvananthapuram, Kollam, Alappuzha, Pathanamthitta)",
     "org": "Department of Employment, Government of Kerala",
-    "fmt": "Physical",
-    "fee": "Free (registration only via the government portal; no fee stated)",
-    "regClose": "",
+    "fmt": "Online registration with direct interviews at district fairs",
+    "fee": "Not stated in sources",
+    "regClose": "Not stated in sources; employer registration open on privatejobs.employment.kerala.gov.in",
     "url": "https://privatejobs.employment.kerala.gov.in",
-    "source": "https://sarkariyojana.com/niyukthi-job-fest?noamp=mobile",
+    "source": "https://sarkariyojana.com/niyukthi-job-fest",
     "lastVerified": "2026-12-03"
   },
   {
@@ -1337,11 +1402,11 @@
     "id": "auto-126",
     "name": "Pandit Dindayal Upadhyay Rojgar Melawa (Employment Fair)",
     "date": "Recurring — check portal",
-    "region": "Bhandara district, Maharashtra (West India)",
+    "region": "Bhandara, Maharashtra",
     "org": "Department of Skills, Employment, Entrepreneurship and Innovation, District Bhandara, Government of Maharashtra",
     "fmt": "Physical",
-    "fee": "",
-    "regClose": "",
+    "fee": "Not stated in sources",
+    "regClose": "Not stated in sources",
     "url": "https://bhandara.gov.in/department-of-skills-employment-entrepreneurship-and-innovation",
     "source": "https://bhandara.gov.in/department-of-skills-employment-entrepreneurship-and-innovation",
     "lastVerified": "2026-12-16"
@@ -1373,17 +1438,43 @@
     "lastVerified": "2026-09-02"
   },
   {
-    "id": "auto-107",
-    "name": "Rojgar Mela (Job Fair) – DNH & DD, with local industries and Daman Industries Association; no date published on the source page",
+    "id": "auto-47",
+    "name": "Rojgar Mela (Gujarat) – MYBharat listing",
     "date": "Recurring — check portal",
-    "region": "Dadra & Nagar Haveli and Daman & Diu (UT)",
-    "org": "Department of Industries, DNH & DD, with Daman Industries Association and other departments",
-    "fmt": "Physical",
-    "fee": "",
-    "regClose": "",
+    "region": "Gujarat",
+    "org": "Not stated in source; MYBharat event listing with a Gujarat Government contact (dee-sab@gujarat.gov.in)",
+    "fmt": "Not stated in sources",
+    "fee": "Not stated in sources",
+    "regClose": "Not stated in sources; application via file upload on the MYBharat event page",
+    "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=ROJGAR-MELA&key=261111476261",
+    "source": "https://mybharat.gov.in/vo/pages/event_detail?event_name=ROJGAR-MELA&key=261111476261",
+    "lastVerified": "2026-10-08"
+  },
+  {
+    "id": "auto-107",
+    "name": "Rojgar Mela (Job Fair) – DNH & DD",
+    "date": "Recurring — check portal",
+    "region": "Dadra & Nagar Haveli and Daman & Diu",
+    "org": "Department of Industries, DNH & DD, with Daman Industries Association, Labour & Employment and other departments",
+    "fmt": "Physical (online candidate registration via QR code)",
+    "fee": "100% free registration for candidates; employer fee not stated in sources",
+    "regClose": "Not stated in sources",
     "url": "http://www.dicdnhdd.in",
     "source": "http://www.dicdnhdd.in",
     "lastVerified": "2026-12-10"
+  },
+  {
+    "id": "auto-133",
+    "name": "Rojgar Mela – District Mau",
+    "date": "Recurring — check portal",
+    "region": "Mau, Uttar Pradesh",
+    "org": "District administration, Mau (mau.nic.in)",
+    "fmt": "Physical (government, private and employment fair)",
+    "fee": "Not stated in sources",
+    "regClose": "Not stated in sources (source lists only a scheme period of 01/01/2021 – 31/12/2030)",
+    "url": "https://mau.nic.in/en/scheme/rojgar-mela",
+    "source": "https://mau.nic.in/en/scheme/rojgar-mela",
+    "lastVerified": "2026-12-17"
   },
   {
     "id": "auto-91",
