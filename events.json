@@ -675,11 +675,11 @@
     "id": "auto-77",
     "name": "NextGen Career Connect Employment Fair 2027",
     "date": "2027-01-17",
-    "region": "Janakpuri, New Delhi (Delhi)",
+    "region": "Janakpuri, New Delhi (Delhi NCT)",
     "org": "MeetGrow",
     "fmt": "Physical",
-    "fee": "Registration is free (per event page)",
-    "regClose": "The research did not find a registration closing date",
+    "fee": "Registration is free",
+    "regClose": "null",
     "url": "https://meetgrow.in/events/nextgen-career-connect-employment-fair-2027",
     "source": "https://meetgrow.in/events/nextgen-career-connect-employment-fair-2027",
     "lastVerified": "2026-12-01"
@@ -774,6 +774,19 @@
     "url": "https://bharatjobsfair.com/home",
     "source": "https://www.airmeet.com/hub/blog/major-global-job-fairs-in-2026 ; https://bharatjobsfair.com/home",
     "lastVerified": "2026-12-03"
+  },
+  {
+    "id": "auto-134",
+    "name": "Bharat Jobs Fair 2027 (multi-day career counselling, mock interviews and Mega Hiring Day)",
+    "date": "2027-02-15",
+    "region": "PAN India (city not specified in the source)",
+    "org": "Bharat Jobs Fair (organiser legal name not stated in the source)",
+    "fmt": "Physical (on-ground: 15–16 Feb 2027 career counselling & mock interviews; 17 Feb 2027 Mega Hiring Day)",
+    "fee": "null",
+    "regClose": "null",
+    "url": "https://bharatjobsfair.com/faqs",
+    "source": "https://bharatjobsfair.com/faqs",
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "auto-66",
@@ -1230,6 +1243,19 @@
     "lastVerified": "2026-10-08"
   },
   {
+    "id": "e5",
+    "name": "National Career Service (NCS) Employment Fair / Job Fair 2026 — year-round district job fairs",
+    "date": "Recurring — check portal",
+    "region": "All India — NCS portal covers 28 states and 8 Union Territories; district job fair schedule updated weekly/monthly by local employment exchanges",
+    "org": "Ministry of Labour and Employment, Government of India (National Career Service portal)",
+    "fmt": "Hybrid — online registration/application on NCS, physical district job fairs",
+    "fee": "null",
+    "regClose": "As per individual job fair event (portal registration open 01 Jan 2026 – 31 Dec 2026)",
+    "url": "https://www.ncs.gov.in",
+    "lastVerified": "2026-08-27",
+    "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration"
+  },
+  {
     "id": "auto-60",
     "name": "National Career Service (NCS) Job Fairs / Rojgaar Melas - ongoing listings across states",
     "date": "Recurring — check portal",
@@ -1293,19 +1319,6 @@
     "url": "https://rojgarsangam.in/ncs-employment-fair-online-registration",
     "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration",
     "lastVerified": "2026-10-05"
-  },
-  {
-    "id": "e5",
-    "name": "NCS Employment Fair 2026 – district-level job fairs across states and UTs",
-    "date": "Recurring — check portal",
-    "region": "All India (28 states and 8 union territories)",
-    "org": "Ministry of Labour and Employment, Government of India – National Career Service (NCS)",
-    "fmt": "Hybrid (online registration; offline district job fairs)",
-    "fee": "₹0 – free registration for all categories; no fee for any online or offline job fair",
-    "regClose": "Registration open 01 Jan 2026 to 31 Dec 2026; last date as per individual job fair event",
-    "url": "https://www.ncs.gov.in",
-    "lastVerified": "2026-08-27",
-    "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration"
   },
   {
     "id": "auto-113",
