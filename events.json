@@ -633,6 +633,19 @@
     "lastVerified": "2026-12-15"
   },
   {
+    "id": "auto-20",
+    "name": "Bihar Rojgar Mela — Muzaffarpur district (one-day job fair)",
+    "date": "2027-01-05",
+    "region": "Muzaffarpur, Bihar (East India)",
+    "org": "Bihar Labour Resources Department / District Employment Office (listed on detjob.bihar.gov.in)",
+    "fmt": "Physical — venue not shown publicly; check district fair card",
+    "fee": "Free",
+    "regClose": "",
+    "url": "https://detjob.bihar.gov.in",
+    "source": "https://www.naukri.baalbo.com/post/bihar-rojgar-mela-district-wise-registration-2026",
+    "lastVerified": "2026-08-30"
+  },
+  {
     "id": "auto-109",
     "name": "Career and Placement event – Assam Skill Development Mission event calendar entry (limited details published)",
     "date": "2027-01-05",
@@ -779,9 +792,9 @@
     "id": "auto-134",
     "name": "Bharat Jobs Fair 2027 (multi-day career counselling, mock interviews and Mega Hiring Day)",
     "date": "2027-02-15",
-    "region": "PAN India (city not specified in the source)",
-    "org": "Bharat Jobs Fair (organiser legal name not stated in the source)",
-    "fmt": "Physical (on-ground: 15–16 Feb 2027 career counselling & mock interviews; 17 Feb 2027 Mega Hiring Day)",
+    "region": "PAN India (physical; 15–17 Feb 2027 — 15–16 Feb counselling/mock interviews, 17 Feb Mega Hiring Day)",
+    "org": "Bharat Jobs Fair 2027",
+    "fmt": "Physical (on-ground)",
     "fee": "null",
     "regClose": "null",
     "url": "https://bharatjobsfair.com/faqs",
@@ -813,6 +826,19 @@
     "url": "https://www.instagram.com/p/DUVSesEDUhx?hl=en",
     "source": "https://www.instagram.com/p/DUVSesEDUhx?hl=en",
     "lastVerified": "2026-12-08"
+  },
+  {
+    "id": "auto-136",
+    "name": "Rojgar Mela — March 2027 listing on Rojgaar Sangam portal (venue/district not published)",
+    "date": "2027-03-05",
+    "region": "Not published in source — venue and district not shown for this listing",
+    "org": "Rojgaar Sangam / Regional Employment Office Bareilly — Uttar Pradesh Seva Yojan Vibhag",
+    "fmt": "Physical — District Employment Office Gyanpur, Bhadohi; slot and gate pass bookable on portal",
+    "fee": "",
+    "regClose": "",
+    "url": "https://rs.psweb.in/rojgaar-mela",
+    "source": "https://rs.psweb.in/rojgaar-mela",
+    "lastVerified": "2026-12-19"
   },
   {
     "id": "auto-92",
@@ -1009,19 +1035,6 @@
     "lastVerified": "2026-12-06"
   },
   {
-    "id": "auto-20",
-    "name": "Bihar Rojgar Mela / Niyojan Mela / Job Fair — district-wise",
-    "date": "Recurring — check portal",
-    "region": "Bihar, district-wise (East India)",
-    "org": "Bihar Labour Resource Department (district Niyojan Karyalaya / District HQ)",
-    "fmt": "Physical",
-    "fee": "Free",
-    "regClose": "",
-    "url": "https://detjob.bihar.gov.in",
-    "source": "https://www.skillupbihar.in/guides/bihar-rojgar-mela-job-fair-2026",
-    "lastVerified": "2026-08-30"
-  },
-  {
     "id": "auto-118",
     "name": "CG Rojgar Mela 2026 — Chhattisgarh placement camps (5 districts)",
     "date": "Recurring — check portal",
@@ -1085,6 +1098,19 @@
     "url": "https://www.marugujarat.in/2026/05/gandhinagar-mega-job-fair-2026-registration",
     "source": "https://www.marugujarat.in/2026/05/gandhinagar-mega-job-fair-2026-registration",
     "lastVerified": "2026-09-04"
+  },
+  {
+    "id": "auto-135",
+    "name": "Haryana Directorate of Employment monthly Job Fairs — December 2026 tentative schedule (district-wise)",
+    "date": "Recurring — check portal",
+    "region": "Haryana (North India) — district-wise schedule published as a document; individual district dates not verified in findings",
+    "org": "Directorate of Employment, Haryana",
+    "fmt": "",
+    "fee": "",
+    "regClose": "",
+    "url": "https://hreyahs.gov.in/schemenewdupdates",
+    "source": "https://hreyahs.gov.in/schemenewdupdates",
+    "lastVerified": "2026-12-19"
   },
   {
     "id": "auto-104",
@@ -1243,19 +1269,6 @@
     "lastVerified": "2026-10-08"
   },
   {
-    "id": "e5",
-    "name": "National Career Service (NCS) Employment Fair / Job Fair 2026 — year-round district job fairs",
-    "date": "Recurring — check portal",
-    "region": "All India — NCS portal covers 28 states and 8 Union Territories; district job fair schedule updated weekly/monthly by local employment exchanges",
-    "org": "Ministry of Labour and Employment, Government of India (National Career Service portal)",
-    "fmt": "Hybrid — online registration/application on NCS, physical district job fairs",
-    "fee": "null",
-    "regClose": "As per individual job fair event (portal registration open 01 Jan 2026 – 31 Dec 2026)",
-    "url": "https://www.ncs.gov.in",
-    "lastVerified": "2026-08-27",
-    "source": "https://rojgarsangam.in/ncs-employment-fair-online-registration"
-  },
-  {
     "id": "auto-60",
     "name": "National Career Service (NCS) Job Fairs / Rojgaar Melas - ongoing listings across states",
     "date": "Recurring — check portal",
@@ -1374,10 +1387,10 @@
   },
   {
     "id": "auto-83",
-    "name": "Niyukthi Job Fest (district job fairs)",
+    "name": "Niyukthi Job Fest 2026 (employer registration open for district job fairs)",
     "date": "Recurring — check portal",
-    "region": "Kerala (district employment exchanges, incl. Thiruvananthapuram, Kollam, Alappuzha, Pathanamthitta)",
-    "org": "Department of Employment, Government of Kerala",
+    "region": "Kerala (South India) — Thiruvananthapuram, Kollam, Alappuzha, Pathanamthitta",
+    "org": "Niyukthi Job Fest, Kerala employment department portal (privatejobs.employment.kerala.gov.in)",
     "fmt": "Online registration with direct interviews at district fairs",
     "fee": "Not stated in sources",
     "regClose": "Not stated in sources; employer registration open on privatejobs.employment.kerala.gov.in",
@@ -1692,6 +1705,19 @@
     "regClose": "Rolling",
     "url": "https://www.rojgarstudies.com/up-rojgar-mela-june-2026-recruitment/",
     "lastVerified": "2026-08-27"
+  },
+  {
+    "id": "e5",
+    "name": "NCS Job Fair 2026 at NICS, Noida (weekly employer–candidate fair)",
+    "date": "Recurring — every Friday (check portal)",
+    "region": "Noida, Uttar Pradesh (North India)",
+    "org": "National Career Service (NCS) / NICS, Noida",
+    "fmt": "Physical — A-49, Block A, Industrial Area, Sector 62, Noida, 10:00 AM – 3:00 PM",
+    "fee": "null",
+    "regClose": "As per individual job fair event (portal registration open 01 Jan 2026 – 31 Dec 2026)",
+    "url": "https://www.ncs.gov.in",
+    "lastVerified": "2026-08-27",
+    "source": "https://www.facebook.com/NationalCareerService/posts/join-the-ncs-job-fair-2026-at-nics-noida-to-explore-job-openings-and-connect-wit/1814407914024568"
   },
   {
     "id": "auto-103",
